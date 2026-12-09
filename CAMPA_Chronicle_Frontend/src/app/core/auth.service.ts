@@ -3,6 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { Router } from '@angular/router';
 import { firstValueFrom } from 'rxjs';
 import { NATIONAL, Role, User } from './models';
+import { environment } from '../../environments/environment';
 
 const TOKEN_KEY = 'chronicle.token';
 const USER_KEY = 'chronicle.user';
@@ -71,6 +72,6 @@ export class AuthService {
   /** URL for an authenticated file (img src cannot send headers). */
   fileUrl(id: number | undefined | null): string {
     if (!id) return '';
-    return `/api/files/${id}?access_token=${encodeURIComponent(this.token() || '')}`;
+    return `${environment.apiUrl}/files/${id}?access_token=${encodeURIComponent(this.token() || '')}`;
   }
 }
