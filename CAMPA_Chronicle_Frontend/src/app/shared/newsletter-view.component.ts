@@ -561,7 +561,7 @@ togglePreview(id: number) {
 
   url(id: number) {
     const pt = this.printToken();
-    if (pt) return `/api/public/print/files/${id}?t=${encodeURIComponent(pt)}`;
+    if (pt) return `${environment.apiUrl}/public/print/files/${id}?t=${encodeURIComponent(pt)}`;
     return this.publicUrls()
   ? `${environment.apiUrl}/public/files/${id}`
   : this.auth.fileUrl(id);
