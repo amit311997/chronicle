@@ -1,0 +1,1692 @@
+{
+  "info": {
+    "_postman_id": "39b9231b-fec9-4c85-a5c9-3ee0e246332d",
+    "name": "CAMPA Chronicle API",
+    "description": "API collection for the CAMPA Chronicle Spring Boot backend. Set collection variables before use. Authentication uses a JWT captured by Login. Run Get CAPTCHA, inspect its base64 image, enter its answer in captchaAnswer, then run Login. Mutating and delete requests may change data; use a test database.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "pm.test(\"HTTP response is successful\", function () { pm.expect(pm.response.code).to.be.within(200, 299); });"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8081",
+      "type": "string"
+    },
+    {
+      "key": "username",
+      "value": "national.admin",
+      "type": "string"
+    },
+    {
+      "key": "password",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "captchaId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "captchaAnswer",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "finYear",
+      "value": "2025-2026",
+      "type": "string"
+    },
+    {
+      "key": "quarter",
+      "value": "Q1",
+      "type": "string"
+    },
+    {
+      "key": "component",
+      "value": "SUCCESS_STORY",
+      "type": "string"
+    },
+    {
+      "key": "contentStatus",
+      "value": "APPROVED",
+      "type": "string"
+    },
+    {
+      "key": "stateName",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "stateId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "circleId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "contentId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "newsletterId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "newsletterSlug",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "portalItemId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "agencyId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "officerId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "schemeId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "userId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "attachmentId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "notificationId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "printToken",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "auditType",
+      "value": "CONTENT",
+      "type": "string"
+    },
+    {
+      "key": "auditAction",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "query",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "dateFrom",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "dateTo",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Get CAPTCHA",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/auth/captcha",
+            "description": "Run first. Inspect the base64 PNG, enter its answer in captchaAnswer, and use the generated captchaId.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"CAPTCHA returned\", function () { pm.response.to.have.status(200); });",
+                  "const data = pm.response.json(); pm.collectionVariables.set(\"captchaId\", data.id);",
+                  "pm.test(\"CAPTCHA image is present\", function () { pm.expect(data.image).to.include(\"base64,\"); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"{{username}}\",\n  \"password\": \"{{password}}\",\n  \"captchaId\": \"{{captchaId}}\",\n  \"captcha\": \"{{captchaAnswer}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/auth/login",
+            "description": "On success stores the JWT. Set credentials and solve a fresh CAPTCHA first.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const data = pm.response.json(); pm.collectionVariables.set(\"token\", data.token);",
+                  "  if (data.user && data.user.id) pm.collectionVariables.set(\"userId\", String(data.user.id));",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "PARIVESH login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"{{username}}\",\n  \"password\": \"{{password}}\",\n  \"captchaId\": \"{{captchaId}}\",\n  \"captcha\": \"{{captchaAnswer}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/auth/parivesh",
+            "description": "Alternative PARIVESH sign-in; requires configured credentials and a fresh CAPTCHA.",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Get current user",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/auth/me"
+          }
+        },
+        {
+          "name": "Change password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"oldPassword\": \"{{password}}\",\n  \"newPassword\": \"ReplaceThis123!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/auth/change-password",
+            "description": "Changes the authenticated account password."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Public APIs",
+      "item": [
+        {
+          "name": "Health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/actuator/health",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public homepage",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/home",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public newsletter list",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/newsletters?q=&finYear={{finYear}}",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public newsletter details",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/newsletters/{{newsletterSlug}}",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public newsletter share links",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/newsletters/{{newsletterSlug}}/share-links",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public headline",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/headline",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Newsletter templates",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/newsletter-templates",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public chat",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"Summarize CAMPA restoration work.\",\n  \"history\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/public/chat",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public file download",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/files/{{attachmentId}}",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public newsletter PDF",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/newsletters/{{newsletterSlug}}/pdf",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public print newsletter data (token required)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/print/newsletters/{{newsletterId}}?t={{printToken}}",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public print file (token required)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/print/files/{{attachmentId}}?t={{printToken}}",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "Public push key",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/push/public-key",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dashboard, catalog and activities",
+      "item": [
+        {
+          "name": "Dashboard summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/dashboard?component={{component}}&quarter={{quarter}}&finYear={{finYear}}&state={{stateName}}"
+          }
+        },
+        {
+          "name": "Dashboard chat",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"Summarize the dashboard results.\",\n  \"history\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/chat"
+          }
+        },
+        {
+          "name": "Get catalog",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/catalog"
+          }
+        },
+        {
+          "name": "Get schemes catalog",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/catalog/schemes"
+          }
+        },
+        {
+          "name": "List activities",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/activities"
+          }
+        },
+        {
+          "name": "Get activity logframes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/activities/logframes"
+          }
+        },
+        {
+          "name": "Sync CAMPA activities",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/activities/sync?finYear={{finYear}}",
+            "description": "National Admin only; contacts the configured CAMPA service."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Location masters",
+      "item": [
+        {
+          "name": "List states",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/master/states"
+          }
+        },
+        {
+          "name": "List circles for state",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/master/circles?stateId={{stateId}}"
+          }
+        },
+        {
+          "name": "List divisions for state",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/master/divisions?stateId={{stateId}}&circleId={{circleId}}"
+          }
+        },
+        {
+          "name": "Sync PARIVESH location hierarchy",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/master/sync/hierarchy?stateId={{stateId}}",
+            "description": "National Admin only; contacts PARIVESH."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Content repository",
+      "item": [
+        {
+          "name": "Content metadata",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/content/meta"
+          }
+        },
+        {
+          "name": "List content",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/content?status={{contentStatus}}&component={{component}}&quarter={{quarter}}&finYear={{finYear}}&state={{stateName}}&mine=true"
+          }
+        },
+        {
+          "name": "Get content item",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/content/{{contentId}}"
+          }
+        },
+        {
+          "name": "Create content draft",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Postman test story\",\n  \"category\": \"OTHER\",\n  \"activityName\": \"Afforestation\",\n  \"schemeName\": null,\n  \"component\": \"SUCCESS_STORY\",\n  \"quarter\": \"Q1\",\n  \"finYear\": \"{{finYear}}\",\n  \"theme\": \"Restoration\",\n  \"summary\": \"A sample story created for API testing.\",\n  \"body\": \"Sample content body.\",\n  \"achievements\": \"Sample achievement.\",\n  \"outcomes\": \"Sample outcome.\",\n  \"latitude\": 20,\n  \"longitude\": 78,\n  \"media\": [],\n  \"contributors\": [],\n  \"dataTable\": null,\n  \"tags\": \"postman,test\",\n  \"declarationAccepted\": true,\n  \"podcastNominated\": false,\n  \"language\": \"en\",\n  \"activityArea\": \"Nursery, Seed, and Planting-Material Development\",\n  \"subActivity\": \"Seedling production\",\n  \"sections\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/content"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const data = pm.response.json();",
+                  "  if (data.id) pm.collectionVariables.set(\"contentId\", String(data.id));",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Update content item",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Postman test story\",\n  \"category\": \"OTHER\",\n  \"activityName\": \"Afforestation\",\n  \"schemeName\": null,\n  \"component\": \"SUCCESS_STORY\",\n  \"quarter\": \"Q1\",\n  \"finYear\": \"{{finYear}}\",\n  \"theme\": \"Restoration\",\n  \"summary\": \"A sample story created for API testing.\",\n  \"body\": \"Sample content body.\",\n  \"achievements\": \"Sample achievement.\",\n  \"outcomes\": \"Sample outcome.\",\n  \"latitude\": 20,\n  \"longitude\": 78,\n  \"media\": [],\n  \"contributors\": [],\n  \"dataTable\": null,\n  \"tags\": \"postman,test\",\n  \"declarationAccepted\": true,\n  \"podcastNominated\": false,\n  \"language\": \"en\",\n  \"activityArea\": \"Nursery, Seed, and Planting-Material Development\",\n  \"subActivity\": \"Seedling production\",\n  \"sections\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/content/{{contentId}}"
+          }
+        },
+        {
+          "name": "Submit content item",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/content/{{contentId}}/submit"
+          }
+        },
+        {
+          "name": "Review content item",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"action\": \"APPROVE\",\n  \"comment\": \"Reviewed via Postman.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/content/{{contentId}}/review"
+          }
+        },
+        {
+          "name": "AI content assistant",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"task\": \"summary\",\n  \"title\": \"Restoration activity\",\n  \"text\": \"Describe the work and its outcomes.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/content/ai-assist"
+          }
+        },
+        {
+          "name": "Delete content item",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/content/{{contentId}}",
+            "description": "Destructive. Use only for a test draft you created."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Newsletters",
+      "item": [
+        {
+          "name": "List newsletters",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/newsletters"
+          }
+        },
+        {
+          "name": "Get newsletter",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}"
+          }
+        },
+        {
+          "name": "Create newsletter draft",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Postman API test newsletter\",\n  \"subtitle\": \"Test issue\",\n  \"issueLabel\": \"Quarter I\",\n  \"quarter\": \"Q1\",\n  \"finYear\": \"{{finYear}}\",\n  \"theme\": \"Restoration\",\n  \"templateId\": 1,\n  \"coverAttachmentId\": null,\n  \"editorialNote\": \"Sample editorial note.\",\n  \"socialText\": \"Sample social message.\",\n  \"headlineText\": null,\n  \"sections\": [\n    {\n      \"component\": \"SUCCESS_STORY\",\n      \"title\": \"Postman sample story\",\n      \"body\": \"<p>Sample newsletter section.</p>\",\n      \"contentItemId\": null,\n      \"media\": [],\n      \"dataTable\": null,\n      \"stateName\": \"Maharashtra\",\n      \"divisionName\": \"Test Division\",\n      \"credit\": \"Postman API test\",\n      \"blockType\": \"STORY\",\n      \"width\": \"full\",\n      \"mediaCols\": 2,\n      \"style\": \"card\",\n      \"bgColor\": \"#ffffff\",\n      \"textColor\": \"#222222\",\n      \"align\": \"left\",\n      \"videoUrl\": null\n    }\n  ],\n  \"language\": \"en\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/newsletters"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const data = pm.response.json();",
+                  "  if (data.id) pm.collectionVariables.set(\"newsletterId\", String(data.id));",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Update newsletter draft",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Postman API test newsletter\",\n  \"subtitle\": \"Test issue\",\n  \"issueLabel\": \"Quarter I\",\n  \"quarter\": \"Q1\",\n  \"finYear\": \"{{finYear}}\",\n  \"theme\": \"Restoration\",\n  \"templateId\": 1,\n  \"coverAttachmentId\": null,\n  \"editorialNote\": \"Sample editorial note.\",\n  \"socialText\": \"Sample social message.\",\n  \"headlineText\": null,\n  \"sections\": [\n    {\n      \"component\": \"SUCCESS_STORY\",\n      \"title\": \"Postman sample story\",\n      \"body\": \"<p>Sample newsletter section.</p>\",\n      \"contentItemId\": null,\n      \"media\": [],\n      \"dataTable\": null,\n      \"stateName\": \"Maharashtra\",\n      \"divisionName\": \"Test Division\",\n      \"credit\": \"Postman API test\",\n      \"blockType\": \"STORY\",\n      \"width\": \"full\",\n      \"mediaCols\": 2,\n      \"style\": \"card\",\n      \"bgColor\": \"#ffffff\",\n      \"textColor\": \"#222222\",\n      \"align\": \"left\",\n      \"videoUrl\": null\n    }\n  ],\n  \"language\": \"en\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}"
+          }
+        },
+        {
+          "name": "Auto-compose newsletter",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quarter\": \"Q1\",\n  \"finYear\": \"{{finYear}}\",\n  \"templateId\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/newsletters/auto-compose",
+            "description": "Creates a draft from approved content and configured AI services."
+          }
+        },
+        {
+          "name": "Compose from content IDs",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contentIds\": [\n    \"{{contentId}}\"\n  ],\n  \"title\": \"Composed test newsletter\",\n  \"subtitle\": \"API test\",\n  \"quarter\": \"Q1\",\n  \"finYear\": \"{{finYear}}\",\n  \"templateId\": 1,\n  \"groupBy\": \"division\",\n  \"aiRewrite\": false,\n  \"snapshot\": false,\n  \"contributorsRoll\": false,\n  \"appendTo\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/newsletters/compose"
+          }
+        },
+        {
+          "name": "Translate newsletter edition",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}/translate?target=hi"
+          }
+        },
+        {
+          "name": "Add content to newsletter",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}/add-content/{{contentId}}"
+          }
+        },
+        {
+          "name": "Submit newsletter",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}/submit"
+          }
+        },
+        {
+          "name": "Return newsletter for changes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"comment\": \"Please revise this test issue.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}/return"
+          }
+        },
+        {
+          "name": "Publish newsletter",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}/publish?shareSocial=false&headline=false"
+          }
+        },
+        {
+          "name": "Archive newsletter",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}/archive"
+          }
+        },
+        {
+          "name": "Set newsletter headline",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"on\": true,\n  \"text\": \"CAMPA Chronicle test headline\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}/headline"
+          }
+        },
+        {
+          "name": "Get newsletter share links",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}/share-links"
+          }
+        },
+        {
+          "name": "Export newsletter PDF",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/export/newsletters/{{newsletterId}}.pdf"
+          }
+        },
+        {
+          "name": "Delete newsletter",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/newsletters/{{newsletterId}}",
+            "description": "Destructive. Use only for a test draft you created."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Portal content",
+      "item": [
+        {
+          "name": "Get bulletin",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/bulletin"
+          }
+        },
+        {
+          "name": "List portal items",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/portal-items"
+          }
+        },
+        {
+          "name": "Create portal item",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"type\": \"NOTICE\",\n  \"title\": \"Postman test notice\",\n  \"subtitle\": \"API collection test\",\n  \"description\": \"Sample portal notice.\",\n  \"itemDate\": \"2026-12-01\",\n  \"url\": \"https://example.org\",\n  \"attachmentId\": null,\n  \"imageId\": null,\n  \"highlight\": false,\n  \"sortOrder\": 0,\n  \"active\": true,\n  \"mediaIds\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/portal-items"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const data = pm.response.json();",
+                  "  if (data.id) pm.collectionVariables.set(\"portalItemId\", String(data.id));",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Update portal item",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"type\": \"NOTICE\",\n  \"title\": \"Postman test notice\",\n  \"subtitle\": \"API collection test\",\n  \"description\": \"Sample portal notice.\",\n  \"itemDate\": \"2026-12-01\",\n  \"url\": \"https://example.org\",\n  \"attachmentId\": null,\n  \"imageId\": null,\n  \"highlight\": false,\n  \"sortOrder\": 0,\n  \"active\": true,\n  \"mediaIds\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/portal-items/{{portalItemId}}"
+          }
+        },
+        {
+          "name": "Delete portal item",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/portal-items/{{portalItemId}}",
+            "description": "Destructive. Use only for a test item you created."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Agencies, officers and schemes",
+      "item": [
+        {
+          "name": "Agency options",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/agencies/options"
+          }
+        },
+        {
+          "name": "List agencies",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/agencies"
+          }
+        },
+        {
+          "name": "Create agency",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Test Agency\",\n  \"institute\": \"Forest Department\",\n  \"programmeDivision\": \"Afforestation\",\n  \"address\": \"Test address\",\n  \"stateName\": \"Maharashtra\",\n  \"active\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/agencies"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const data = pm.response.json();",
+                  "  if (data.id) pm.collectionVariables.set(\"agencyId\", String(data.id));",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Update agency",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Test Agency\",\n  \"institute\": \"Forest Department\",\n  \"programmeDivision\": \"Afforestation\",\n  \"address\": \"Test address\",\n  \"stateName\": \"Maharashtra\",\n  \"active\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/agencies/{{agencyId}}"
+          }
+        },
+        {
+          "name": "Delete agency",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/agencies/{{agencyId}}",
+            "description": "Destructive. Use only for a test agency you created."
+          }
+        },
+        {
+          "name": "List officers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/agencies/officers?agencyId={{agencyId}}"
+          }
+        },
+        {
+          "name": "Create officer",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"agencyId\": \"{{agencyId}}\",\n  \"name\": \"Postman Test Officer\",\n  \"designation\": \"Officer\",\n  \"division\": \"Test Division\",\n  \"email\": \"postman.officer@example.org\",\n  \"mobile\": \"9000000000\",\n  \"password\": \"ChangeMe123!\",\n  \"active\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/agencies/officers"
+          }
+        },
+        {
+          "name": "Update officer",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"agencyId\": \"{{agencyId}}\",\n  \"name\": \"Postman Test Officer\",\n  \"designation\": \"Officer\",\n  \"division\": \"Test Division\",\n  \"email\": \"postman.officer@example.org\",\n  \"mobile\": \"9000000000\",\n  \"password\": \"ChangeMe123!\",\n  \"active\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/agencies/officers/{{officerId}}"
+          }
+        },
+        {
+          "name": "Delete officer",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/agencies/officers/{{officerId}}",
+            "description": "Destructive. Use only for a test officer you created."
+          }
+        },
+        {
+          "name": "List agency schemes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/agencies/schemes"
+          }
+        },
+        {
+          "name": "Create scheme",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Test Scheme\",\n  \"startYear\": \"2025-2026\",\n  \"periodYears\": 3,\n  \"agencyId\": \"{{agencyId}}\",\n  \"programmeDivision\": \"Afforestation\",\n  \"officerId\": null,\n  \"active\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/agencies/schemes"
+          }
+        },
+        {
+          "name": "Update scheme",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Test Scheme\",\n  \"startYear\": \"2025-2026\",\n  \"periodYears\": 3,\n  \"agencyId\": \"{{agencyId}}\",\n  \"programmeDivision\": \"Afforestation\",\n  \"officerId\": null,\n  \"active\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/agencies/schemes/{{schemeId}}"
+          }
+        },
+        {
+          "name": "Delete scheme",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/agencies/schemes/{{schemeId}}",
+            "description": "Destructive. Use only for a test scheme you created."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "List users",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/users"
+          }
+        },
+        {
+          "name": "List roles",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/users/roles"
+          }
+        },
+        {
+          "name": "Create user",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"postman.test.user\",\n  \"password\": \"ChangeMe123!\",\n  \"fullName\": \"Postman Test User\",\n  \"email\": \"postman.test@example.org\",\n  \"mobile\": \"9000000000\",\n  \"designation\": \"Tester\",\n  \"organisation\": \"CAMPA\",\n  \"role\": \"INSTITUTION\",\n  \"stateName\": \"Maharashtra\",\n  \"circleName\": null,\n  \"divisionName\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/users"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const data = pm.response.json();",
+                  "  if (data.id) pm.collectionVariables.set(\"userId\", String(data.id));",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Update user",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Postman Test User\",\n  \"email\": \"postman.test@example.org\",\n  \"mobile\": \"9000000000\",\n  \"designation\": \"Tester\",\n  \"organisation\": \"CAMPA\",\n  \"stateName\": \"Maharashtra\",\n  \"circleName\": null,\n  \"divisionName\": null,\n  \"active\": true,\n  \"password\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/users/{{userId}}"
+          }
+        },
+        {
+          "name": "Change user role",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"role\": \"INSTITUTION\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/users/{{userId}}/role"
+          }
+        }
+      ]
+    },
+    {
+      "name": "File upload and downloads",
+      "item": [
+        {
+          "name": "Upload file",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": ""
+                },
+                {
+                  "key": "caption",
+                  "value": "Postman test upload",
+                  "type": "text"
+                },
+                {
+                  "key": "credit",
+                  "value": "API test",
+                  "type": "text"
+                },
+                {
+                  "key": "publicFile",
+                  "value": "false",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": "{{baseUrl}}/api/files",
+            "description": "Choose a local test file in Postman for the file form field."
+          }
+        },
+        {
+          "name": "Download file",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/files/{{attachmentId}}"
+          }
+        },
+        {
+          "name": "Get file metadata",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/files/{{attachmentId}}/meta"
+          }
+        },
+        {
+          "name": "Download public file",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/files/{{attachmentId}}",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Push notifications",
+      "item": [
+        {
+          "name": "Subscribe to push notifications",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"endpoint\": \"https://push.example.org/subscription/test\",\n  \"keys\": {\n    \"p256dh\": \"replace-with-browser-p256dh\",\n    \"auth\": \"replace-with-browser-auth\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/push/subscribe"
+          }
+        },
+        {
+          "name": "Unsubscribe from push notifications",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"endpoint\": \"https://push.example.org/subscription/test\",\n  \"keys\": {\n    \"p256dh\": \"replace-with-browser-p256dh\",\n    \"auth\": \"replace-with-browser-auth\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/push/unsubscribe"
+          }
+        },
+        {
+          "name": "Send test notification",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/push/test"
+          }
+        },
+        {
+          "name": "Broadcast notification",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Postman test\",\n  \"body\": \"API broadcast test\",\n  \"url\": \"/dashboard\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/push/broadcast"
+          }
+        },
+        {
+          "name": "List notifications",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/notifications"
+          }
+        },
+        {
+          "name": "Mark notification read",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/notifications/{{notificationId}}/read"
+          }
+        },
+        {
+          "name": "Mark all notifications read",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{baseUrl}}/api/notifications/read-all"
+          }
+        },
+        {
+          "name": "Delete notification",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/notifications/{{notificationId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Audit",
+      "item": [
+        {
+          "name": "Search audit log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/audit?type={{auditType}}&action={{auditAction}}&q={{query}}&from={{dateFrom}}&to={{dateTo}}&actorId={{userId}}"
+          }
+        },
+        {
+          "name": "Get audit trail",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/audit/{{auditType}}/{{contentId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exports",
+      "item": [
+        {
+          "name": "Export table as Excel",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Postman API export\",\n  \"columns\": [\n    {\n      \"key\": \"title\",\n      \"label\": \"Title\"\n    },\n    {\n      \"key\": \"status\",\n      \"label\": \"Status\"\n    }\n  ],\n  \"rows\": [\n    {\n      \"title\": \"Sample row\",\n      \"status\": \"APPROVED\"\n    }\n  ],\n  \"pivot\": null,\n  \"landscape\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/export/xlsx"
+          }
+        },
+        {
+          "name": "Export table as PDF",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Postman API export\",\n  \"columns\": [\n    {\n      \"key\": \"title\",\n      \"label\": \"Title\"\n    },\n    {\n      \"key\": \"status\",\n      \"label\": \"Status\"\n    }\n  ],\n  \"rows\": [\n    {\n      \"title\": \"Sample row\",\n      \"status\": \"APPROVED\"\n    }\n  ],\n  \"pivot\": null,\n  \"landscape\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/export/pdf"
+          }
+        },
+        {
+          "name": "Export repository as Excel",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/export/repository.xlsx?status={{contentStatus}}"
+          }
+        },
+        {
+          "name": "Export newsletter as PDF",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/export/newsletters/{{newsletterId}}.pdf"
+          }
+        },
+        {
+          "name": "Download public newsletter PDF",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/public/newsletters/{{newsletterSlug}}/pdf",
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Language and translation",
+      "item": [
+        {
+          "name": "Translation service status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/lang/status"
+          }
+        },
+        {
+          "name": "Translate text",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"texts\": [\n    \"CAMPA supports restoration activities.\"\n  ],\n  \"html\": [\n    false\n  ],\n  \"source\": \"en\",\n  \"target\": \"hi\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/lang/translate"
+          }
+        },
+        {
+          "name": "Transliterate text",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"text\": \"Campa\",\n  \"target\": \"hi\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/api/lang/transliterate"
+          }
+        }
+      ]
+    }
+  ]
+}

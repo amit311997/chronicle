@@ -1,0 +1,829 @@
+# CAMPA Chronicle - Quarterly Themes & Activities (Newsletter Guidelines)
+# Format:  @Q|months|theme   >intro text   #CODE|activity area   -sub-activity
+@Q1|April to June|Preparing the Ground for Restoration
+>Quarter I shall primarily focus on preparatory, planning, institutional, technical, capacity-building, and pre-plantation activities undertaken for the effective implementation of afforestation, forest restoration, biodiversity conservation, and other CAMPA-supported interventions. However, the coverage of the newsletter shall not be restricted only to the activities listed. All stakeholders may submit information on any significant activity, programme, achievement, innovation, event, field intervention, or institutional development undertaken during the reporting period from April to June, subject to its relevance to CAMPA objectives and verification by the concerned authority.
+#A|Nursery, Seed, and Planting-Material Development
+-Establishment, strengthening, and management of forest nurseries
+-Production of native, indigenous, and locally suitable species
+-Development of root trainers, mist chambers, shade houses, and related nursery infrastructure
+-Identification and development of seed sources
+-Collection and procurement of seeds
+-Seed treatment, testing, storage, and germination activities
+-Raising of quality planting material
+-Maintenance and grading of seedlings
+-Quality assessment of planting material
+-Transportation and distribution planning for seedlings
+-Training of nursery personnel and field staff
+-Adoption of innovative nursery technologies and practices
+#B|Baseline Assessment and Site Selection
+-Identification and prioritisation of plantation and restoration sites
+-Baseline surveys and field assessments
+-Assessment of existing vegetation and site conditions
+-Soil, topographical, hydrological, and ecological assessments
+-Identification of degraded forest areas and restoration needs
+-Assessment of encroachment, grazing, fire, invasive species, and other site-level pressures
+-Biodiversity documentation and habitat assessment
+-Identification of suitable areas for Assisted Natural Regeneration
+-Selection of sites for compensatory afforestation and other approved CAMPA activities
+-Verification and documentation of proposed intervention areas
+-Preparation of baseline photographs, maps, and field records
+#C|Planning and Preparation of Plantation and Restoration Sites
+-Preparation of annual and site-specific implementation plans
+-Preparation or revision of Detailed Project Reports
+-Micro-planning and landscape-level planning
+-Demarcation, layout, and mapping of intervention areas
+-Site clearance and removal of unwanted vegetation, wherever approved
+-Pit digging, trenching, contour marking, and other preparatory works
+-Fencing and protection arrangements
+-Planning for plantation models, spacing, and treatment requirements
+-Selection of appropriate native and site-suitable species
+-Assessment of planting-material requirements
+-Preparation of work schedules and deployment plans
+-Planning for post-plantation maintenance and protection
+-Advance works and other pre-plantation operations
+#D|Soil and Moisture Conservation
+-Planning, construction, repair, and maintenance of soil and moisture conservation structures
+-Contour trenches and staggered contour trenches
+-Continuous contour trenches
+-Check dams, loose-boulder structures, and gabion structures
+-Gully plugging and nala treatment
+-Water-harvesting and groundwater-recharge structures
+-Percolation tanks, ponds, and other water-conservation measures
+-Treatment of erosion-prone and degraded areas
+-Catchment and watershed-based planning
+-Drainage-line treatment
+-Ridge-to-valley treatment planning
+-Documentation of completed soil and moisture conservation works
+-Innovative and nature-based water-conservation practices
+#E|GIS-Based Planning, Mapping, and Digital Documentation
+-GIS-based identification and mapping of intervention areas
+-Geo-referencing and geo-tagging of project sites
+-Preparation of spatial databases and thematic maps
+-Mapping of plantations, nurseries, restoration sites, water bodies, and soil and moisture conservation works
+-Use of remote-sensing data and satellite imagery
+-Drone-based surveys and documentation, wherever applicable and approved
+-Integration of field information with GIS or other designated digital platforms
+-Recording of geographical coordinates and administrative details
+-Preparation and updating of digital site boundaries
+-Before-intervention photographic and spatial documentation
+-Identification of data gaps and correction of spatial records
+-Training and orientation on geo-tagging, GIS, and digital reporting tools
+#F|Community Participation and Stakeholder Consultation
+-Consultation with local communities and concerned stakeholders
+-Village-level meetings and awareness programmes
+-Participatory planning and identification of local restoration priorities
+-Engagement of Joint Forest Management Committees, Eco-Development Committees, Biodiversity Management Committees, Self-Help Groups, and other community institutions
+-Consultation with Panchayati Raj Institutions and urban local bodies, wherever relevant
+-Mobilisation of local communities for plantation, protection, and restoration activities
+-Documentation of traditional ecological knowledge
+-Identification of community roles and responsibilities
+-Awareness activities on forest protection, biodiversity conservation, fire prevention, and sustainable resource management
+-Participation of women, youth, local institutions, and community groups
+-Development of benefit-sharing, livelihood-support, or community-engagement approaches, wherever applicable
+-Documentation of community perspectives, experiences, and contributions
+#G|Capacity Building and Institutional Strengthening
+-Training and orientation of forest officers, frontline staff, field teams, and implementing agencies
+-Capacity building of State/UT CAMPA personnel
+-Training of community institutions, nursery workers, and field functionaries
+-Workshops, consultations, conferences, and knowledge-sharing events
+-Orientation on CAMPA guidelines, monitoring requirements, and reporting formats
+-Training on nursery management, plantation techniques, Assisted Natural Regeneration, biodiversity monitoring, GIS, and geo-tagging
+-Development and dissemination of manuals, guidelines, standard operating procedures, and training materials
+-Exposure visits and exchange programmes
+-Institutional coordination meetings
+-Review meetings and preparatory consultations
+-Identification of technical and capacity gaps
+-Engagement with research institutions, technical organisations, academic institutions, civil society organisations, and other knowledge partners
+#H|Institutional Planning, Coordination, and Governance
+-Preparation and approval of Annual Plans of Operation
+-Planning and review of CAMPA-funded interventions
+-Coordination among National CAMPA, State/UT CAMPA authorities, Forest Departments, implementing agencies, and institutional partners
+-Constitution or convening of technical, monitoring, evaluation, and review committees
+-Administrative and technical approvals
+-Financial planning and allocation-related activities
+-Development or revision of operational guidelines and reporting formats
+-Preparation of monitoring, documentation, and communication frameworks
+-Review of physical and financial progress
+-Identification of implementation challenges and corrective measures
+-Development of partnerships and inter-institutional coordination mechanisms
+-Preparatory activities for procurement, engagement of agencies, or technical support, as applicable
+-Actions undertaken to improve transparency, accountability, and data quality
+#I|Monitoring, Evaluation, and Field Verification
+-Baseline monitoring and documentation
+-Pre-plantation site inspections
+-Field verification of proposed works
+-Monitoring of nursery readiness and planting-material quality
+-Verification of soil and moisture conservation works
+-Review of site preparation and protection arrangements
+-Development of monitoring indicators, formats, and checklists
+-GIS-based and geo-tagged monitoring
+-Third-party monitoring and evaluation-related activities
+-Review of earlier plantations and restoration interventions
+-Monitoring and documentation of survival, growth, maintenance, and protection works carried forward from previous periods
+-Identification of gaps, constraints, and corrective actions
+-Preparation of monitoring reports, field notes, photographic records, and case documentation
+#J|Forest Protection, Fire Management, and Risk Preparedness
+-Forest-fire prevention and preparedness activities
+-Creation and maintenance of fire lines
+-Awareness programmes on forest-fire prevention
+-Deployment and training of fire-control teams
+-Procurement or maintenance of fire-fighting equipment
+-Fire-risk mapping and identification of vulnerable areas
+-Establishment or strengthening of fire-alert and response mechanisms
+-Protection against grazing, encroachment, illicit felling, and other threats
+-Fencing, boundary demarcation, and watch-and-ward arrangements
+-Planning for pest, disease, drought, flood, and other climate-related risks
+-Preparedness measures to protect plantations and restoration sites
+#K|Biodiversity, Wildlife, and Habitat Improvement
+-Biodiversity surveys and documentation
+-Habitat assessment and habitat-improvement planning
+-Identification and restoration planning for wildlife habitats and corridors
+-Conservation planning for native flora and fauna
+-Management planning for invasive alien species
+-Development and restoration of grasslands, wetlands, and other ecosystems
+-Planning and preparation of waterholes and habitat-support structures
+-Documentation of threatened, endemic, or ecologically significant species
+-Human-wildlife conflict mitigation planning, wherever relevant
+-Collaboration with scientific and research institutions
+-Awareness and outreach activities relating to biodiversity conservation
+#L|Research, Innovation, and Knowledge Management
+-Research studies and technical assessments
+-Pilot activities and demonstration models
+-Adoption of new restoration, nursery, monitoring, or plantation techniques
+-Climate-resilient restoration approaches
+-Use of digital technologies for planning and monitoring
+-Documentation of good practices and lessons learned
+-Preparation of case studies, technical notes, manuals, and knowledge products
+-Scientific collaboration and institutional partnerships
+-Development of decision-support tools and databases
+-Dissemination of research findings and field-level innovations
+-Replication or scaling-up of successful approaches
+#M|Communication, Awareness, and Outreach
+-Public-awareness campaigns
+-Environment-related observances, events, and campaigns conducted during the quarter
+-Exhibitions, seminars, workshops, and outreach programmes
+-Publication of reports, brochures, factsheets, newsletters, videos, and other communication materials
+-Social-media and digital-communication initiatives through approved official platforms
+-Media coverage of CAMPA-supported activities
+-Documentation of field stories, success stories, and institutional achievements
+-Photography, videography, and preparation of visual records
+-Participation in national, State/UT-level, or institutional events
+-Recognition of exemplary community, field, and institutional contributions
+#N|Scheme-Specific and Special Initiatives (Funded by the National CAMPA Funds)
+-MISHTI: Coastal and mangrove mapping, identification and assessment of mangrove restoration sites, nursery preparation, stakeholder consultation, community mobilisation, baseline documentation, and preparatory activities related to mangrove restoration
+-Nagar Van Yojana (NVY): Identification of urban forest sites, urban ecological assessment, preparation or revision of Detailed Project Reports, species planning, stakeholder consultation, geo-referencing, site preparation, and coordination with urban local bodies and other concerned institutions
+-Conservation Action Plan for Great Indian Bustard: Habitat assessment, grassland mapping, baseline surveys, nesting site identification, stakeholder consultation, conservation planning
+-School Nursery Yojana: Nursery planning, seed collection, nursery bed preparation, awareness programmes, school enrolment and capacity building
+-Conservation and Management of Gharial (Gavialis gangeticus): Nesting-site monitoring and protection; hatching monitoring; rearing-centre management; veterinary care; stakeholder engagement
+-Management of Tigers Outside Tiger Reserves (TOTR): Planning and baseline monitoring; identification of human-tiger conflict areas; procurement of protection and monitoring technology
+-National Centre of Excellence for Human-Wildlife Conflict Management: Policy and action-plan review; database updating; identification and mapping of human-wildlife conflict areas
+-Conservation and Management of Sloth Bear in India: Sloth bear population and distribution surveys; identification of conflict hotspots and degraded habitats
+-Endangered Species Recovery Programme (Sangai, Gangetic Dolphin, and Dugong): Planning, baseline surveys and identification of priority habitats for Sangai, Gangetic Dolphin, and Dugong
+-Estimation of Economic Losses Due to Forest Fire: Stakeholder consultation, finalisation of study areas and collection of baseline data
+-Establishing Metapopulation of Cheetahs in India: Site preparation, fencing and ecological restoration of identified cheetah habitats
+-PARIVESH 2.0: Portal maintenance, system review and user-support activities
+-Preparatory and implementation-related activities under other approved schemes, programmes, special projects, and convergence initiatives relevant to CAMPA objectives
+-Activities undertaken in collaboration with Ministries, State/UT Governments, local bodies, research institutions, technical agencies, civil society organisations, and other institutional partners
+#O|Ongoing, Cross-Quarter, and Other Relevant Activities
+-Ongoing activities initiated in an earlier quarter but continued or completed during April to June
+-Maintenance, monitoring, protection, and evaluation of earlier plantations and restoration works
+-Significant milestones achieved during the quarter
+-Physical and financial progress updates
+-Success stories, innovations, and good practices
+-Challenges encountered and corrective measures taken
+-Institutional achievements, awards, recognitions, and partnerships
+-Important policy, administrative, technical, or programme developments
+-Activities undertaken through convergence with other schemes or programmes
+-Any other relevant CAMPA-supported activity undertaken during the reporting period that contributes to afforestation, restoration, forest protection, biodiversity conservation, community participation, institutional strengthening, monitoring, research, communication, or knowledge sharing
+
+@Q2|July to September|Season of Restoration
+>Quarter II shall primarily focus on plantation, afforestation, Assisted Natural Regeneration, ecological restoration, habitat improvement, soil and moisture conservation, community participation, and associated field activities undertaken during the monsoon period under CAMPA-supported interventions. However, newsletter coverage shall not be restricted only to the activities listed. All stakeholders may submit information on any significant activity, programme, achievement, innovation, event, field intervention, research output, or institutional development undertaken during July to September, subject to its relevance to CAMPA objectives and verification by the concerned authority.
+#A|Plantation and Afforestation Activities
+-Compensatory afforestation works
+-Block plantation and landscape-level plantation
+-Enrichment plantation and gap plantation
+-Plantation in degraded forest areas
+-Plantation of native, indigenous, and locally suitable species
+-Plantation under approved restoration models
+-Transportation and distribution of planting material
+-Final inspection and quality assessment of seedlings before planting
+-Pit planting, line planting, cluster planting, and other approved plantation methods
+-Staking, mulching, soil working, and watering after planting
+-Use of appropriate spacing and species combinations
+-Establishment of mixed-species and climate-resilient plantations
+-Recording of plantation area, species, seedlings planted, and location details
+-Geo-tagged and photographic documentation of plantation activities
+-Documentation of plantation-season progress and achievements
+#B|Assisted Natural Regeneration
+-Identification and treatment of areas suitable for Assisted Natural Regeneration
+-Protection of naturally regenerating seedlings and coppice shoots
+-Singling, pruning, and coppice management
+-Removal of competing vegetation, wherever technically prescribed
+-Soil working and moisture-conservation measures around natural regeneration
+-Gap filling with native and site-suitable species
+-Protection from grazing, fire, and other disturbances
+-Invasive-species control in Assisted Natural Regeneration areas
+-Monitoring of natural regeneration density, growth, and species composition
+-Documentation of regeneration status through photographs and field records
+-Community participation in the protection of regeneration areas
+-Innovative and landscape-specific Assisted Natural Regeneration practices
+#C|Plantation-Site Operations and Maintenance
+-Completion of pending site-preparation activities
+-Pit preparation and treatment before planting
+-Transportation, handling, and temporary storage of seedlings at plantation sites
+-Replacement of damaged or unsuitable planting material
+-Gap filling and casualty replacement during the suitable planting period
+-Weeding, hoeing, soil working, mulching, and watering
+-Application of approved soil amendments or organic inputs, wherever prescribed
+-Repair and maintenance of fencing and protective structures
+-Maintenance of fire lines and access paths
+-Protection of plantations from grazing and biotic pressure
+-Drainage management in waterlogged plantation areas
+-Corrective measures in sites affected by heavy rainfall, erosion, or flooding
+-Maintenance of earlier plantations and restoration sites
+-Recording of field operations, labour deployment, and plantation progress
+#D|Soil and Moisture Conservation
+-Construction, repair, and maintenance of soil and moisture conservation structures
+-Contour trenches, staggered contour trenches, and continuous contour trenches
+-Check dams, loose-boulder structures, and gabion structures
+-Gully plugging and nala treatment
+-Water-harvesting and groundwater-recharge structures
+-Percolation tanks, ponds, and other water-conservation measures
+-Drainage-line treatment and stream-bank stabilisation
+-Catchment and watershed-based treatment works
+-Ridge-to-valley treatment activities
+-Erosion-control and slope-stabilisation measures
+-Rehabilitation of structures damaged by heavy rainfall
+-Vegetative measures for soil stabilisation and moisture retention
+-Monitoring of water retention, runoff control, and structure performance
+-Documentation of completed works through maps, photographs, and field records
+#E|Forest, Landscape, and Ecosystem Restoration
+-Restoration of degraded forest landscapes
+-Restoration of grasslands, wetlands, riverine areas, catchments, and other ecosystems
+-Restoration of coastal and mangrove ecosystems
+-Rehabilitation of areas affected by erosion, fire, invasive species, or other disturbances
+-Restoration using native and locally suitable species
+-Ecological restoration of fragmented habitats
+-Landscape connectivity and corridor-restoration activities
+-Treatment of degraded land through appropriate vegetative and structural measures
+-Restoration of riparian vegetation and water-linked ecosystems
+-Climate-resilient and site-specific restoration interventions
+-Integration of plantation, Assisted Natural Regeneration, soil conservation, and protection measures
+-Monitoring and documentation of restoration progress
+-Innovative and nature-based restoration approaches
+#F|Biodiversity, Wildlife, and Habitat Improvement
+-Habitat restoration and improvement activities
+-Plantation of native species supporting biodiversity and wildlife habitats
+-Improvement and restoration of wildlife corridors
+-Grassland, wetland, and riparian habitat management
+-Development, restoration, or maintenance of waterholes
+-Creation and maintenance of habitat-support structures
+-Management and control of invasive alien species
+-Biodiversity surveys and monsoon-season documentation
+-Documentation of native flora and fauna observed at intervention sites
+-Conservation interventions for threatened, endemic, or ecologically significant species
+-Restoration of degraded habitats and ecological niches
+-Human-wildlife conflict mitigation activities, wherever relevant
+-Collaboration with research, scientific, and wildlife institutions
+-Monitoring of ecological changes and early restoration responses
+#G|Community Participation and Stakeholder Engagement
+-Community-led plantation and restoration activities
+-Plantation drives and public-participation campaigns
+-Mobilisation of local communities for planting, maintenance, and protection
+-Participation of Joint Forest Management Committees, Eco-Development Committees, Biodiversity Management Committees, Self-Help Groups, and other community institutions
+-Engagement of Panchayati Raj Institutions and urban local bodies
+-Participation of women, youth, educational institutions, volunteers, and local organisations
+-Village-level meetings, consultations, and awareness programmes
+-Citizen engagement in urban forestry and restoration initiatives
+-Documentation and application of traditional ecological knowledge
+-Identification of community roles in plantation maintenance and protection
+-Livelihood-support activities linked to restoration and conservation
+-Development of community-based monitoring and protection mechanisms
+-Documentation of community experiences, contributions, and good practices
+-Recognition of exemplary community participation
+#H|Capacity Building and Technical Support
+-Training of forest officers, frontline staff, field teams, and implementing agencies
+-Capacity building of State/UT CAMPA personnel
+-Training of nursery workers, plantation teams, community institutions, and field functionaries
+-Field demonstrations on planting, mulching, soil working, and maintenance techniques
+-Training on how to comply with the description of the work plan
+-Orientation on Assisted Natural Regeneration and ecological restoration
+-Training on native-species selection and plantation-quality standards
+-Capacity building on soil and moisture conservation measures
+-Training on biodiversity and habitat monitoring
+-Orientation on GIS, geo-tagging, digital reporting, and photographic documentation
+-Demonstrations of innovative plantation and restoration techniques
+-Workshops, consultations, conferences, and knowledge-sharing events
+-Exposure visits and exchange programmes
+-Technical guidance provided by research and scientific institutions
+-Identification of implementation and capacity gaps
+-Development and dissemination of technical manuals, field protocols, and training materials
+#I|GIS-Based Monitoring, Mapping, and Digital Documentation
+-Geo-referencing and geo-tagging of plantation and restoration sites
+-GIS-based mapping of areas covered during the plantation season
+-Updating of digital plantation and restoration boundaries
+-Mapping of soil and moisture conservation works
+-Preparation and updating of spatial databases
+-Use of remote-sensing data and satellite imagery
+-Drone-based surveys and documentation, wherever applicable and approved
+-Recording of geographical coordinates and administrative details
+-Before, during, and after intervention photographic documentation
+-Digital recording of species, plantation area, planting material, and physical progress
+-Integration of field information with designated GIS or digital platforms
+-Verification and correction of spatial-data gaps
+-Preparation of thematic maps and visual progress summaries
+-Training and support for field-level digital reporting
+#J|Monitoring, Evaluation, and Field Verification
+-Monitoring of plantation and restoration progress
+-Verification of plantation area, species, spacing, and planting density
+-Assessment of planting-material quality and species suitability
+-Monitoring of plantation survival and early establishment
+-Field verification of Assisted Natural Regeneration activities
+-Inspection of soil and moisture conservation structures
+-Verification of habitat-improvement and biodiversity-related interventions
+-Monitoring of maintenance and protection arrangements
+-GIS-based, geo-tagged, and photographic monitoring
+-Third-party monitoring and evaluation-related activities
+-Review of implementation against approved plans and targets
+-Monitoring of institutional projects, studies, and special initiatives
+-Identification of implementation gaps, constraints, and risks
+-Documentation of corrective measures taken during the monsoon period
+-Preparation of monitoring reports, inspection notes, case documentation, and progress records
+#K|Forest Protection and Site Maintenance
+-Protection of plantations and restoration sites from grazing and encroachment
+-Fencing, boundary demarcation, watch-and-ward, and community-based protection
+-Protection against illicit felling and other biotic pressures
+-Monitoring of pests, diseases, and seedling mortality
+-Corrective measures for waterlogging and poor drainage
+-Protection of sites affected by floods, erosion, landslides, or excessive rainfall
+-Repair of damaged fencing, access routes, and conservation structures
+-Stabilisation of vulnerable slopes and stream banks
+-Invasive-species control and management
+-Maintenance of fire lines and other protection infrastructure
+-Preparation for post-monsoon forest-fire risks
+-Documentation of site-level threats and response measures
+-Development of climate- and risk-responsive plantation-protection approaches
+#L|Research, Innovation, and Knowledge Management
+-Field implementation of National CAMPA-funded research projects and studies
+-Establishment and monitoring of pilot sites and demonstration plots
+-Testing of innovative plantation and restoration techniques
+-Research on native species, planting material, and restoration models
+-Climate-resilient plantation and ecosystem-restoration approaches
+-Studies on soil, water, biodiversity, habitat, and ecosystem recovery
+-Technology-based monitoring and data-collection initiatives
+-Application of remote sensing, GIS, digital tools, and decision-support systems
+-Field validation and data collection under ongoing studies
+-Documentation of preliminary findings, outputs, and milestones
+-Preparation of case studies, technical notes, manuals, and knowledge products
+-Documentation of good practices, implementation experiences, and lessons learned
+-Scientific collaboration and institutional partnerships
+-Replication and scaling-up of successful approaches
+-Dissemination of research findings and field-level innovations
+#M|Institutional Projects, Coordination, and Governance
+-Quarterly progress under National CAMPA-funded institutional projects
+-Field activities undertaken by research, technical, academic, and implementing institutions
+-Progress under studies, monitoring assignments, capacity-building programmes, and special projects
+-Coordination among National CAMPA, State/UT CAMPA authorities, Forest Departments, implementing agencies, and institutional partners
+-Technical, monitoring, evaluation, and review meetings
+-Review of physical and financial progress
+-Administrative, technical, and financial approvals related to implementation
+-Procurement, deployment, and technical-support activities
+-Inter-institutional consultations and partnerships
+-Field visits and joint inspections by concerned institutions
+-Development or revision of technical protocols and reporting formats
+-Identification of implementation challenges and corrective actions
+-Documentation of outputs, deliverables, milestones, and institutional achievements
+-Measures to improve transparency, accountability, data quality, and coordination
+#N|Communication, Awareness, and Outreach
+-Plantation campaigns and public-awareness drives
+-Van Mahotsav and other environment-related observances conducted during the quarter
+-Exhibitions, seminars, workshops, field events, and outreach programmes
+-Publication of reports, brochures, factsheets, videos, and other communication materials
+-Official social-media and digital-communication initiatives
+-Media coverage of CAMPA-supported activities
+-Documentation of field stories, success stories, and institutional achievements
+-Photography, videography, and preparation of visual records
+-Participation in national, State/UT-level, institutional, and community events
+-Dissemination of plantation and restoration progress
+-Recognition of exemplary field teams, institutions, communities, and other stakeholders
+-Knowledge-sharing and cross-learning among States/UTs and institutional partners
+#O|Scheme-Specific and Special Initiatives (Funded by the National CAMPA Funds)
+-MISHTI: Mangrove plantation and restoration; transportation and planting of suitable mangrove species; coastal-site treatment; nursery support; community mobilisation; protection measures; geo-tagging; monitoring; and documentation of restoration progress
+-Nagar Van Yojana: Urban forest plantation; site development; planting of suitable native species; citizen engagement; participation of urban local bodies and institutions; maintenance; protection; geo-tagging; monitoring; and documentation of urban forestry progress
+-Conservation Action Plan for Great Indian Bustard: Habitat improvement, grassland restoration, water source development, protection measures, awareness and community participation
+-School Nursery Yojana: Nursery establishment, seed sowing, seedling raising, plantation activities, student participation and environmental campaigns
+-Conservation and Management of Gharial (Gavialis gangeticus): Habitat and river-condition monitoring; post-hatching monitoring; rearing-facility maintenance; capacity building; awareness activities
+-Management of Tigers Outside Tiger Reserves: Deployment of monitoring tools; capacity building of field staff, JFMCs, veterinarians, NGOs and civil-society organisations
+-National Centre of Excellence for Human-Wildlife Conflict Management (NCCM): Deployment of modern technologies; preparation of awareness materials; stakeholder and community engagement
+-Conservation and Management of Sloth Bear in India: Habitat restoration and corridor improvement; early warning and rapid-response mechanisms; field monitoring
+-Endangered Species Recovery Programme (Dolphin, Sangai, Dugong): Habitat improvement, field conservation measures and species population monitoring
+-Estimation of Economic Losses Due to Forest Fire: Burnt-area assessment and classification of forest-fire severity
+-Establishing Metapopulation of Cheetahs in India: International transportation and establishment of cheetahs in safe habitats
+-PARIVESH 2.0: Upgradation of the Forest Clearance module and technical improvements
+-Plantation, restoration, research, monitoring, capacity-building, and field implementation activities under other National CAMPA-funded schemes, institutional projects, special initiatives, and convergence programmes
+-Activities undertaken in collaboration with Ministries, State/UT Governments, Forest Departments, local bodies, research institutions, technical agencies, academic institutions, community organisations, civil society organisations, and other implementing partners
+#P|Progress, Achievements, and Cross-Quarter Activities
+-Activities initiated during Quarter I and implemented or completed during Quarter II
+-Maintenance, monitoring, and protection of earlier plantations and restoration works
+-Physical and financial progress achieved during the quarter
+-Outputs and milestones of National CAMPA-funded projects and schemes
+-Plantation-season achievements and noteworthy field outcomes
+-Success stories, innovations, and replicable good practices
+-Institutional and community achievements
+-Challenges encountered and corrective measures undertaken
+-Lessons learned from plantation and restoration activities
+-Awards, recognitions, partnerships, and significant events
+-Important policy, administrative, technical, and programme developments
+-Activities undertaken through convergence with other approved schemes or programmes
+-Any other significant CAMPA-supported activity undertaken during July to September
+
+@Q3|October to December|Nurturing Forest Recovery
+>Quarter III shall primarily focus on post-plantation care, maintenance, protection, survival monitoring, Assisted Natural Regeneration, habitat improvement, and early ecological recovery following the plantation season. However, newsletter coverage shall not be restricted only to the activities listed. All stakeholders may submit information on any significant activity, programme, achievement, research output, innovation, event, field intervention, or institutional development undertaken during October to December, subject to its relevance to CAMPA objectives and verification by the concerned authority.
+#A|Plantation Maintenance and Post-Plantation Care
+-Maintenance of plantations established during the current and previous plantation seasons
+-Weeding, hoeing, soil working, mulching, and basin preparation
+-Watering and moisture-retention measures, wherever required
+-Application of approved organic inputs or soil amendments
+-Staking and support for newly planted seedlings
+-Repair and maintenance of plantation infrastructure
+-Maintenance of access paths and inspection routes
+-Documentation of plantation condition and maintenance activities
+-Identification of maintenance gaps and corrective measures
+-Innovative and site-specific post-plantation care practices
+#B|Gap Filling and Casualty Replacement
+-Assessment of seedling mortality and plantation gaps
+-Identification of factors responsible for mortality
+-Gap filling with native and site-suitable species
+-Replacement of dead, damaged, diseased, or poorly established seedlings
+-Transportation and distribution of replacement planting material
+-Quality assessment of seedlings used for casualty replacement
+-Corrective treatment of planting pits and surrounding soil
+-Updating of plantation and casualty-replacement records
+-Geo-tagged and photographic documentation of gap-filling activities
+-Monitoring of replaced seedlings and corrective interventions
+#C|Assisted Natural Regeneration Maintenance
+-Maintenance and protection of Assisted Natural Regeneration areas
+-Singling, pruning, and coppice management
+-Removal of competing vegetation, wherever technically prescribed
+-Soil working and moisture-retention measures around natural regeneration
+-Protection of seedlings, saplings, and coppice shoots
+-Gap filling with native species, wherever required
+-Management and control of invasive alien species
+-Monitoring of regeneration density, growth, and species composition
+-Documentation of naturally regenerating flora
+-Community participation in the protection and maintenance of Assisted Natural Regeneration areas
+-Identification of threats and implementation of corrective measures
+#D|Survival, Growth, and Field Monitoring
+-Initial survival assessment of plantations established during the monsoon season
+-Monitoring of seedling growth, vigour, and health
+-Verification of plantation area, species, spacing, and planting density
+-Assessment of species suitability and plantation performance
+-Monitoring of mortality, pest incidence, disease, grazing, and other pressures
+-Field verification of maintenance and protection works
+-Geo-tagged and photographic monitoring
+-GIS-based monitoring and updating of digital plantation records
+-Development and use of monitoring indicators, formats, and checklists
+-Third-party monitoring and evaluation activities
+-Preparation of field-inspection notes, survival records, and monitoring reports
+-Identification of gaps, constraints, and corrective measures
+#E|Forest Protection and Fire Preparedness
+-Protection of plantations and restoration sites from grazing and encroachment
+-Fencing, boundary demarcation, watch-and-ward, and community-based protection
+-Protection against illicit felling and other biotic pressures
+-Creation, clearance, repair, and maintenance of fire lines
+-Fire-risk assessment and mapping of vulnerable areas
+-Preparation and updating of forest-fire management plans
+-Training and deployment planning for fire-control teams
+-Maintenance and readiness assessment of fire-fighting equipment
+-Strengthening of fire-alert and response mechanisms
+-Forest-fire awareness programmes for local communities
+-Monitoring of dry biomass and other fire-related risks
+-Preparation for drought, frost, pest, disease, and other seasonal threats
+#F|Soil and Moisture Conservation Maintenance
+-Inspection of soil and moisture conservation structures after the monsoon
+-Repair and maintenance of contour trenches, check dams, gully plugs, gabion structures, and loose-boulder structures
+-Removal of silt and obstructions, wherever technically required
+-Repair of structures damaged by rainfall, erosion, or runoff
+-Maintenance of water-harvesting and groundwater-recharge structures
+-Stabilisation of eroded slopes, stream banks, and vulnerable sites
+-Vegetative measures for erosion control and soil stabilisation
+-Monitoring of water retention, drainage, runoff control, and structure performance
+-Assessment of the effectiveness of watershed-treatment measures
+-Documentation of maintenance requirements and completed corrective works
+#G|Biodiversity and Habitat Improvement
+-Biodiversity surveys and documentation of flora and fauna
+-Monitoring of ecological changes at plantation and restoration sites
+-Habitat-improvement activities for wildlife and native biodiversity
+-Maintenance and restoration of grasslands, wetlands, riverine areas, and other ecosystems
+-Maintenance of waterholes and habitat-support structures
+-Restoration and protection of wildlife corridors
+-Conservation of threatened, endemic, and ecologically significant species
+-Management and control of invasive alien species
+-Documentation of pollinators, birds, mammals, reptiles, and other indicator species
+-Assessment of habitat quality and ecological recovery
+-Human-wildlife conflict mitigation activities, wherever relevant
+-Collaboration with wildlife, scientific, and research institutions
+#H|Community-Based Protection and Participation
+-Engagement of local communities in plantation maintenance and protection
+-Participation of Joint Forest Management Committees, Eco-Development Committees, Biodiversity Management Committees, Self-Help Groups, and other community institutions
+-Village-level meetings and consultations on plantation protection
+-Community-based grazing and fire-management arrangements
+-Awareness programmes on forest protection, biodiversity, and sustainable resource use
+-Participation of women, youth, local bodies, educational institutions, and volunteers
+-Community monitoring of plantations and restoration sites
+-Documentation of traditional ecological knowledge and local conservation practices
+-Livelihood-support activities linked to conservation and restoration
+-Recognition of exemplary community contributions
+-Documentation of community experiences, challenges, and good practices
+#I|Capacity Building and Technical Support
+-Training of forest officers, frontline staff, field teams, and implementing agencies
+-Capacity building of State/UT CAMPA personnel and institutional partners
+-Training on plantation maintenance, survival assessment, and casualty replacement
+-Orientation on Assisted Natural Regeneration maintenance
+-Training on forest-fire prevention and response
+-Capacity building on biodiversity and habitat monitoring
+-Training in GIS, geo-tagging, digital documentation, and field reporting
+-Field demonstrations of maintenance and protection practices
+-Workshops, consultations, exposure visits, and knowledge-sharing events
+-Development and dissemination of manuals, protocols, checklists, and training materials
+-Technical guidance from research and scientific institutions
+-Identification and resolution of technical and capacity gaps
+#J|Research, Innovation, and Institutional Projects
+-Progress under National CAMPA-funded research projects and studies
+-Monitoring of experimental plots, pilot sites, and demonstration models
+-Research on plantation survival, growth, species suitability, and ecological recovery
+-Studies on Assisted Natural Regeneration, soil, water, biodiversity, and habitat improvement
+-Assessment of climate-resilient plantation and restoration approaches
+-Testing of innovative maintenance, protection, and monitoring technologies
+-Field-data collection and validation under ongoing studies
+-Development of digital tools, databases, and decision-support systems
+-Preparation of technical reports, case studies, manuals, and knowledge products
+-Documentation of preliminary findings, milestones, and deliverables
+-Scientific collaboration and institutional partnerships
+-Replication or scaling-up of successful approaches
+#K|Institutional Coordination, Review, and Governance
+-Quarterly progress review of National CAMPA-funded projects and schemes
+-Review of physical and financial progress
+-Coordination among National CAMPA, State/UT CAMPA authorities, Forest Departments, institutions, and implementing agencies
+-Technical, monitoring, evaluation, and review meetings
+-Joint field visits and inspections by concerned institutions
+-Review of project outputs, milestones, and deliverables
+-Identification of implementation constraints and corrective actions
+-Administrative, technical, and financial decisions related to project implementation
+-Development or revision of monitoring and reporting formats
+-Strengthening of data quality, transparency, accountability, and documentation
+-Development of institutional partnerships and coordination mechanisms
+-Documentation of institutional achievements and programme developments
+#L|Communication, Awareness, and Knowledge Sharing
+-Public-awareness campaigns on plantation protection and ecological recovery
+-Forest-fire awareness and prevention activities
+-Seminars, workshops, exhibitions, field events, and outreach programmes
+-Publication of reports, brochures, factsheets, videos, and knowledge materials
+-Official digital communication and media coverage
+-Documentation of field stories, success stories, and good practices
+-Photography, videography, and preparation of comparative visual records
+-Knowledge sharing among States/UTs, institutions, and implementing agencies
+-Recognition of exemplary field teams, institutions, and communities
+-Dissemination of early plantation and restoration outcomes
+-Documentation of challenges, corrective measures, and lessons learned
+#M|Scheme-Specific and Special Initiatives (Funded by the National CAMPA Funds)
+-MISHTI: Maintenance and protection of mangrove plantations; gap filling; monitoring of mangrove survival and establishment; coastal-site protection; community participation; geo-tagging; and documentation of early restoration outcomes
+-Nagar Van Yojana: Maintenance of urban forest plantations; casualty replacement; watering; soil working; protection; citizen engagement; biodiversity documentation; geo-tagging; and monitoring of urban forest development
+-Conservation Action Plan for Great Indian Bustard: Habitat maintenance, monitoring of restoration sites, species observation, protection activities, field documentation
+-School Nursery Yojana: Nursery maintenance, seedling care, growth monitoring, gap filling, awareness and educational activities
+-Conservation and Management of Gharial (Gavialis gangeticus): Gharial population surveys/census; habitat assessment; ecological and movement studies; research and documentation
+-Management of Tigers Outside Tiger Reserves: Creation of escape refuges and prey-augmentation enclosures; extension and community outreach activities
+-National Centre of Excellence for Human-Wildlife Conflict Management: Capacity-building programmes; certificate courses; workshops; field exchange visits; habitat and movement-ecology studies
+-Conservation and Management of Sloth Bear in India: Training and capacity building; community awareness and outreach; human-sloth bear conflict-mitigation activities
+-Endangered Species Recovery Programme (Dolphin, Sangai, Dugong): Conservation breeding and species-recovery interventions; stakeholder engagement and awareness activities
+-Estimation of Economic Losses Due to Forest Fire: Assessment of economic losses to flora, fauna and hydrological resources
+-Establishing Metapopulation of Cheetahs in India: Field monitoring, veterinary support, biological studies and habitat management
+-PARIVESH 2.0: Handholding support, user assistance and progress monitoring
+-Maintenance, protection, monitoring, research, capacity building, and institutional activities under other National CAMPA-funded schemes, studies, special projects, and convergence initiatives
+#N|Progress, Achievements, and Cross-Quarter Activities
+-Activities initiated during earlier quarters and continued or completed during October to December
+-Progress and achievements under National CAMPA-funded institutional projects
+-Physical and financial progress during the quarter
+-Early plantation-survival and establishment results
+-Significant field, institutional, and community achievements
+-Success stories, innovations, and replicable practices
+-Challenges encountered and corrective measures adopted
+-Awards, recognitions, partnerships, and significant events
+-Policy, administrative, technical, and programme developments
+-Any other relevant CAMPA-supported activity undertaken during the reporting period
+
+@Q4|January to March|Measuring Impact, Inspiring Change
+>Quarter IV shall primarily focus on monitoring, evaluation, assessment of achievements and outcomes, documentation of ecological and social effects, institutional performance, lessons learned, and recommendations for improving future CAMPA-supported interventions. However, newsletter coverage shall not be restricted only to the activities listed. All stakeholders may submit information on any significant activity, programme, achievement, innovation, evaluation finding, research output, event, field intervention, or institutional development undertaken during January to March, subject to its relevance to CAMPA objectives and verification by the concerned authority.
+#A|Monitoring and Evaluation of CAMPA-Funded Interventions
+-Monitoring and evaluation of plantations, restoration works, and other CAMPA-funded interventions
+-Assessment of implementation against approved plans, objectives, and targets
+-Field verification of physical achievements
+-Review of maintenance, protection, and site-management measures
+-Third-party monitoring and evaluation activities
+-Joint monitoring and inspection by concerned authorities and institutions
+-GIS-based, geo-tagged, and photographic verification
+-Assessment of implementation quality and compliance with approved technical standards
+-Identification of gaps, delays, constraints, and implementation risks
+-Documentation of corrective measures and follow-up actions
+-Preparation of monitoring, inspection, and evaluation reports
+#B|Plantation Survival, Growth, and Performance Assessment
+-Survival assessment of plantations established during current and earlier years
+-Assessment of seedling growth, vigour, health, and establishment
+-Species-wise and site-wise review of plantation performance
+-Assessment of planting density, spacing, and plantation composition
+-Documentation of mortality, casualty replacement, and gap-filling requirements
+-Assessment of factors affecting survival and growth
+-Review of maintenance and protection effectiveness
+-Comparison of plantation performance across sites or restoration models
+-Identification of poorly performing sites and corrective measures
+-Geo-tagged and photographic documentation
+-Preparation of survival-assessment records and reports
+#C|Ecological Assessment and Restoration Outcomes
+-Assessment of vegetation recovery and changes in plant cover
+-Evaluation of Assisted Natural Regeneration outcomes
+-Assessment of species composition and regeneration status
+-Documentation of improvement in soil stability and moisture conditions
+-Assessment of erosion control and watershed-treatment outcomes
+-Evaluation of wetland, grassland, mangrove, riverine, and other ecosystem-restoration interventions
+-Documentation of habitat recovery and improvement
+-Assessment of invasive-species management outcomes
+-Identification of early, intermediate, and long-term ecological changes
+-Comparison with available baseline information
+-Documentation of ecological indicators and field observations
+-Recommendations for improving restoration effectiveness
+#D|Biodiversity and Habitat Outcomes
+-Assessment of biodiversity changes at intervention sites
+-Documentation of native flora and fauna
+-Monitoring of threatened, endemic, or ecologically significant species
+-Assessment of wildlife-habitat and corridor improvement
+-Evaluation of grassland, wetland, mangrove, and other habitat interventions
+-Monitoring of waterholes and habitat-support structures
+-Assessment of invasive alien species control measures
+-Documentation of pollinators and other indicator species
+-Review of human-wildlife conflict mitigation interventions
+-Scientific validation and biodiversity monitoring by research institutions
+-Documentation of habitat-related successes, challenges, and lessons learned
+#E|GIS-Based Monitoring and Geospatial Analysis
+-GIS-based analysis of plantation and restoration areas
+-Verification and updating of geo-referenced intervention boundaries
+-Analysis of satellite imagery and remote-sensing data
+-Preparation of plantation, restoration, and change-detection maps
+-Spatial assessment of forest-cover, vegetation, habitat, and landscape changes
+-Geo-tagged verification of completed works
+-Approved drone-based assessment, wherever applicable
+-Mapping of soil and moisture conservation structures
+-Integration of field and spatial data with designated digital platforms
+-Identification and correction of spatial-data gaps
+-Development of thematic maps, dashboards, and visual summaries
+-Documentation of geospatial findings for planning and decision-making
+#F|Carbon, Climate, and Environmental Outcomes
+-Carbon-stock and carbon-sequestration studies, wherever undertaken under approved methodologies
+-Assessment of biomass and vegetation-related indicators
+-Documentation of climate-resilient plantation and restoration outcomes
+-Assessment of soil and water-conservation benefits
+-Documentation of erosion reduction and water-retention outcomes
+-Assessment of ecosystem-service benefits, wherever supported by verified studies
+-Documentation of landscape and habitat-connectivity improvements
+-Review of climate-related risks and adaptation measures
+-Research findings related to carbon, climate, and environmental outcomes
+-Identification of data and methodological gaps
+-Recommendations for strengthening future environmental assessments
+#G|Physical and Financial Achievements
+-Review of approved physical and financial targets
+-Reporting of physical progress and completed activities
+-Reporting of financial progress and expenditure against approved provisions
+-Project-wise, scheme-wise, institution-wise, or activity-wise achievements
+-Assessment of pending works and unachieved targets
+-Documentation of reasons for deviations or delays
+-Reporting of outputs and deliverables completed during the quarter or financial year
+-Review of fund utilisation, wherever appropriate and duly verified
+-Identification of implementation and financial-management challenges
+-Documentation of corrective and follow-up actions
+-Consolidation of annual achievements and significant milestones
+#H|Community, Social, and Livelihood Outcomes
+-Assessment of community participation in plantation, protection, and restoration
+-Documentation of the contribution of local communities and community institutions
+-Assessment of livelihood-support and skill-development activities
+-Documentation of employment and income-support outcomes, wherever verified
+-Participation of women, youth, and community-based organisations
+-Assessment of the functioning of Joint Forest Management Committees, Eco-Development Committees, Biodiversity Management Committees, Self-Help Groups, and other institutions
+-Documentation of community-led monitoring and protection mechanisms
+-Assessment of awareness and behavioural changes
+-Documentation of traditional ecological knowledge and local practices
+-Community feedback, field experiences, and beneficiary perspectives
+-Success stories demonstrating ecological and community outcomes
+-Identification of social and institutional challenges
+#I|Research, Studies, and Institutional Project Outcomes
+-Annual or quarterly progress of National CAMPA-funded research projects and studies
+-Research findings and technical outputs achieved during the reporting period
+-Progress against approved objectives, milestones, and deliverables
+-Results from experimental plots, pilot initiatives, and demonstration models
+-Findings relating to plantations, restoration, biodiversity, soil, water, carbon, habitat, and community participation
+-Outputs from monitoring and evaluation assignments
+-Development of databases, technologies, tools, manuals, protocols, and decision-support systems
+-Publications, research reports, technical notes, and knowledge products
+-Institutional collaborations and scientific partnerships
+-Field validation and application of research findings
+-Recommendations for replication, scaling-up, or further research
+-Documentation of challenges, limitations, and lessons learned
+#J|Innovations and Good Practices
+-Innovative plantation, restoration, protection, and monitoring practices
+-Climate-resilient and nature-based approaches
+-Use of digital technology, GIS, remote sensing, and data platforms
+-Successful community-based conservation models
+-Innovative nursery and planting-material practices
+-Cost-effective and resource-efficient implementation methods
+-Good practices in maintenance, survival improvement, and habitat restoration
+-Institutional innovations in planning, coordination, monitoring, or reporting
+-Replicable models developed by States/UTs, institutions, and implementing agencies
+-Evidence of successful adaptation or scaling-up
+-Documentation of enabling factors and implementation requirements
+-Recognition of exemplary innovations and good practices
+#K|Success Stories and Case Studies
+-Successful plantation, restoration, and Assisted Natural Regeneration interventions
+-Community-led conservation and restoration initiatives
+-Biodiversity and wildlife-habitat improvement cases
+-Mangrove, wetland, grassland, urban forest, and landscape-restoration stories
+-Successful soil and moisture conservation interventions
+-Institutional project achievements and research applications
+-Examples of innovation, convergence, and partnership
+-Stories demonstrating measurable ecological or social outcomes
+-Before-and-after documentation supported by verified evidence
+-Description of context, intervention, approach, outputs, outcomes, challenges, and lessons
+-Potential for replication or scaling-up
+-High-quality photographs, maps, data, and stakeholder perspectives
+#L|Challenges and Corrective Measures
+-Technical, administrative, financial, field-level, and institutional challenges
+-Plant mortality, unsuitable species, poor site conditions, and protection-related issues
+-Delays in implementation, procurement, approvals, or fund flow
+-Data-quality, geo-tagging, monitoring, and reporting gaps
+-Community-participation and coordination challenges
+-Climate, fire, pest, disease, drought, flood, and other environmental risks
+-Challenges faced by institutional projects and research studies
+-Corrective actions already undertaken
+-Follow-up actions required from concerned authorities
+-Recommendations for preventing recurrence
+-Documentation of lessons emerging from implementation constraints
+#M|Institutional Achievements and Capacity Development
+-Capacity-building programmes conducted during the quarter or financial year
+-Training outcomes and application of acquired skills
+-Institutional strengthening and development of technical capabilities
+-Development of guidelines, manuals, Standard Operating Procedures, and reporting systems
+-Establishment or strengthening of monitoring and documentation mechanisms
+-Progress of partnerships with research, technical, academic, and community institutions
+-Awards, recognitions, publications, and institutional milestones
+-Development of digital systems and knowledge repositories
+-Technical support provided to States/UTs and implementing agencies
+-Institutional contributions to policy, planning, monitoring, and implementation
+-Identification of future capacity-building requirements
+#N|Planning and Recommendations for Future Implementation
+-Recommendations emerging from monitoring and evaluation
+-Identification of priority areas for the next planning cycle
+-Proposed improvements in site selection, species selection, and plantation design
+-Recommendations for strengthening maintenance and protection
+-Measures to improve plantation survival and restoration outcomes
+-Recommendations for improving GIS, geo-tagging, data management, and reporting
+-Strengthening of community participation and institutional coordination
+-Future research, monitoring, and capacity-building priorities
+-Scaling-up of successful models and good practices
+-Corrective planning for incomplete or underperforming interventions
+-Requirements for technical, administrative, and institutional support
+-Integration of lessons learned into subsequent Annual Plans of Operation and project plans
+#O|Communication, Publication, and Knowledge Dissemination
+-Publication and dissemination of annual and quarterly achievements
+-Reports, factsheets, case studies, policy briefs, technical notes, and knowledge products
+-Workshops, seminars, conferences, exhibitions, and knowledge-sharing events
+-Presentation of research, evaluation, and monitoring findings
+-Official digital communication and media coverage
+-Documentation of success stories, field experiences, and stakeholder contributions
+-Photography, videography, maps, infographics, and comparative visual records
+-Cross-learning among States/UTs, institutions, and implementing agencies
+-Recognition of exemplary initiatives, institutions, communities, and field teams
+-Archiving of verified data, photographs, reports, and final publications
+#P|Scheme-Specific and Special Initiative Outcomes (Funded by the National CAMPA Funds)
+-MISHTI: Survival and establishment of mangrove plantations; ecological recovery; community participation; coastal protection; geo-tagged monitoring; institutional progress; challenges; lessons learned; and recommendations for subsequent restoration activities
+-Nagar Van Yojana: Survival and growth of urban forest plantations; biodiversity improvement; citizen participation; maintenance and protection outcomes; spatial monitoring; institutional coordination; achievements; and future development requirements
+-Conservation Plan of Great Indian Bustard: Population monitoring, ecological assessment, impact evaluation, research, documentation and conservation review
+-School Nursery Yojana: Seedling inventory, nursery performance assessment, distribution planning, impact assessment, documentation and reporting
+-Conservation and Management of Gharial (Gavialis gangeticus): Consolidation of monitoring and research findings; conservation progress review; coordination; documentation of success stories and best practices; next-cycle planning
+-Management of Tigers Outside Tiger Reserves: Review of conflict-mitigation interventions; assessment of project outcomes; monitoring and evaluation at NTCA headquarters and field levels
+-National Centre of Excellence for Human-Wildlife Conflict Management: Conflict trend and hotspot assessment; database and dashboard updates; documentation of best practices; preparation of reports and subsequent action plans
+-Conservation and Management of Sloth Bear in India: Data analysis; progress review; documentation of best practices; publications and preparation of technical reports
+-Endangered Species Recovery Programme (Dolphin, Sangai, Dugong): Assessment of recovery progress, data consolidation, documentation of outcomes and preparation of subsequent action plans
+-Estimation of Economic Losses Due to Forest Fire: Valuation of forest produce and cultural services; data consolidation, analysis and reporting
+-Establishing Metapopulation of Cheetahs in India: Progress review; community awareness and conflict-management measures; eco-development and livelihood activities
+-PARIVESH 2.0: Consolidation of progress, evaluation of upgrades and annual reporting
+-Monitoring, evaluation, outputs, outcomes, achievements, and lessons from other National CAMPA-funded projects, schemes, research studies, monitoring assignments, capacity-building programmes, and convergence initiatives
+#Q|Annual Progress and Cross-Quarter Activities
+-Consolidated progress from April to March
+-Activities initiated in previous quarters and completed during January to March
+-Annual physical and financial achievements
+-Annual outputs and milestones of institutional projects
+-Progress of ongoing research, monitoring, and capacity-building assignments
+-Significant ecological, social, technical, and institutional outcomes
+-Success stories, innovations, and exemplary practices
+-Challenges encountered throughout the year and corrective measures adopted
+-Awards, recognitions, partnerships, and major events
+-Policy, administrative, technical, and programme developments
+-Priorities and planned activities for the next financial year
+-Any other significant CAMPA-supported activity undertaken during January to March

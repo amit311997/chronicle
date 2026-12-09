@@ -1,0 +1,19 @@
+package in.gov.campa.chronicle;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration;
+import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
+import org.springframework.scheduling.annotation.EnableAsync;
+import org.springframework.scheduling.annotation.EnableScheduling;
+
+@SpringBootApplication(exclude = UserDetailsServiceAutoConfiguration.class)
+@ConfigurationPropertiesScan
+@EnableAsync
+@EnableScheduling
+public class ChronicleApplication {
+    public static void main(String[] args) {
+        System.setProperty("java.awt.headless", "true");
+        SpringApplication.run(ChronicleApplication.class, args);
+    }
+}

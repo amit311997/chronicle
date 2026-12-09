@@ -1,0 +1,1 @@
+import{t as l}from"./main-KJI5ILNH.js";import{Rt as h,mn as pl}from"./chunk-Cur7Ui_W.js";var p=class r{i18n=h(l);transform(t,i){return this.i18n.t(t,i)}static ɵfac=function(i){return new(i||r)};static ɵpipe=pl({name:`t`,type:r,pure:!1})};export{p as t};

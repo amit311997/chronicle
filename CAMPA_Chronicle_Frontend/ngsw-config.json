@@ -1,0 +1,99 @@
+{
+  "$schema": "./node_modules/@angular/service-worker/config/schema.json",
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "resources": {
+        "files": [
+          "/favicon.ico",
+          "/index.csr.html",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/*.css",
+          "/*.js"
+        ]
+      }
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "resources": {
+        "files": [
+          "/**/*.(svg|cur|jpg|jpeg|png|apng|webp|avif|gif|otf|ttf|woff|woff2)",
+          "/i18n/*.json"
+        ]
+      }
+    }
+  ],
+  "navigationUrls": [
+    "/**",
+    "!/**/*.*",
+    "!/**/*__*",
+    "!/**/*__*/**",
+    "!/api/**"
+  ],
+  "dataGroups": [
+    {
+      "name": "master-data",
+      "urls": [
+        "/api/activities",
+        "/api/activities/**",
+        "/api/catalog",
+        "/api/auth/me",
+        "/api/users",
+        "/api/users/**"
+      ],
+      "cacheConfig": {
+        "maxAge": "7d",
+        "timeout": "5s",
+        "maxSize": 200,
+        "strategy": "freshness"
+      }
+    },
+    {
+      "name": "work",
+      "urls": [
+        "/api/dashboard",
+        "/api/content",
+        "/api/content/**",
+        "/api/notifications"
+      ],
+      "cacheConfig": {
+        "maxAge": "3d",
+        "timeout": "6s",
+        "maxSize": 300,
+        "strategy": "freshness"
+      }
+    },
+    {
+      "name": "public",
+      "urls": [
+        "/api/public/newsletters",
+        "/api/public/newsletters/**",
+        "/api/public/headline",
+        "/api/public/newsletter-templates"
+      ],
+      "cacheConfig": {
+        "maxAge": "2d",
+        "timeout": "5s",
+        "maxSize": 100,
+        "strategy": "freshness"
+      }
+    },
+    {
+      "name": "files",
+      "urls": [
+        "/api/public/files/**",
+        "/api/files/**"
+      ],
+      "cacheConfig": {
+        "maxAge": "30d",
+        "maxSize": 300,
+        "strategy": "performance"
+      }
+    }
+  ]
+}

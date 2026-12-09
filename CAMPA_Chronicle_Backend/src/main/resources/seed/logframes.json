@@ -1,0 +1,158 @@
+{
+  "_source": "M&E Framework for CAMPA (Final Draft 28-04-2026), Table 9 log frames and Annexure data sheets",
+  "bands": {
+    "STD": { "label": "0-10%=0, 11-20%=1, 21-40%=2, 41-60%=3, 61-80%=4, 81-100%=5", "thresholds": [10, 20, 40, 60, 80], "inverse": false, "mode": "ratio" },
+    "INF": { "label": "0-10%=0, 11-30%=1, 31-50%=2, 51-70%=3, 71-90%=4, 91-100%=5", "thresholds": [10, 30, 50, 70, 90], "inverse": false, "mode": "ratio" },
+    "INV": { "label": "0-10%=5, 11-20%=4, 21-40%=3, 41-60%=2, 61-80%=1, 81-100%=0", "thresholds": [10, 20, 40, 60, 80], "inverse": true, "mode": "percent" },
+    "PCT": { "label": "0-10%=0, 11-20%=1, 21-40%=2, 41-60%=3, 61-80%=4, 81-100%=5", "thresholds": [10, 20, 40, 60, 80], "inverse": false, "mode": "percent" },
+    "NDVI": { "label": "NDVI <0.2=0, 0.2-0.3=1, 0.31-0.4=2, 0.41-0.6=3, 0.61-0.8=4, >0.8=5", "thresholds": [0.2, 0.3, 0.4, 0.6, 0.8], "inverse": false, "mode": "value" }
+  },
+  "activities": [
+    {
+      "code": "CA", "name": "Compensatory Afforestation", "category": "MANDATORY",
+      "keywords": ["compensatory", "afforestation", "pca", "aca", "plantation"],
+      "works": [
+        { "work": "Nursery", "indicator": "Saplings available vs planned / species maintained", "band": "STD", "method": "Physical inspection and measurement surveys", "evidence": ["Geo-tagged photographs", "Nursery logbooks - sapling records"] },
+        { "work": "Pits for plantation (advance works)", "indicator": "No. of pits vs target, size/quality as per norms (45x45x45 cm)", "band": "STD", "method": "Physical verification (geo-tagged photos)", "evidence": ["Measurement of pits as per norms", "Work done against measurement books"] },
+        { "work": "Saplings planted & survival", "indicator": "Survival percentage (10% of plantation area per site)", "band": "PCT", "method": "Field verification, Annexure C sampling", "evidence": ["Geo-tagged field photos"] },
+        { "work": "Plant diversity", "indicator": "No. of species planted vs planned", "band": "STD", "method": "Inventory of plantation richness (NWPC 2023, Annexure D)", "evidence": ["Logbook entries"] },
+        { "work": "Canopy cover (plantation older than 5 years)", "indicator": "Change in canopy cover (NDVI)", "band": "NDVI", "method": "Satellite image processing and NDVI assessment", "evidence": ["KML files", "Geo-tagged drone photographs of fixed plots"] },
+        { "work": "Protection huts / camps", "indicator": "No. of huts functional vs planned", "band": "INF", "method": "Site inspection; SoR compliance", "evidence": ["Construction records", "Pre and post completion photos"] },
+        { "work": "Fireline", "indicator": "Length/number of fire lines created vs approved", "band": "INF", "method": "Field inspection before and during fire season", "evidence": ["Geo-tagged photos", "Equipment records and duty rosters"] },
+        { "work": "Replacement planting", "indicator": "Survival of the replacement plantation", "band": "PCT", "method": "Survival percentage of replacement plantation", "evidence": ["Geo-tagged site photographs", "Logbooks / plantation journals"] }
+      ]
+    },
+    {
+      "code": "CAT", "name": "Catchment Area Treatment", "category": "MANDATORY",
+      "keywords": ["catchment", "cat plan", "check dam", "percolation", "trench"],
+      "works": [
+        { "work": "Physical structures (check dams, ponds, percolation tanks, trenches, V-ditches)", "indicator": "No. of structures completed in time vs target", "band": "STD", "method": "Physical verification and measurement as per MB", "evidence": ["Geo-tagged photographs of structures", "Measurement books and site maps", "Quality check audit reports"] },
+        { "work": "Soil moisture regime", "indicator": "Soil moisture at site vs adjacent forest (sample at 10-15 cm)", "band": "STD", "method": "Soil moisture assessment", "evidence": ["Soil sample records"] },
+        { "work": "Bund plantation", "indicator": "Survival percentage and growth along bunds", "band": "PCT", "method": "Physical verification of bunds", "evidence": ["Geo-tagged photographs"] }
+      ]
+    },
+    {
+      "code": "IWMP", "name": "Integrated Wildlife Management Plan", "category": "MANDATORY",
+      "keywords": ["wildlife", "iwmp", "habitat", "water point", "forage"],
+      "works": [
+        { "work": "Plantation", "indicator": "Plantation survival percentage", "band": "PCT", "method": "Survival - 10% of plantation area (Annexure C)", "evidence": ["Geo-tagged photographs"] },
+        { "work": "De-weeding", "indicator": "Presence of weed within surveyed quadrat (%)", "band": "INV", "method": "Treated vs untreated plots", "evidence": ["Official records of de-weeding"] },
+        { "work": "Fencing", "indicator": "Length/area covered vs approved plan + quality", "band": "STD", "method": "Physical measurement", "evidence": ["Measurement books", "Geo-tagged photos"] },
+        { "work": "Thala (basin) making", "indicator": "Percentage of plants with proper thala", "band": "PCT", "method": "Physical verification", "evidence": ["Geo-tagged photos"] },
+        { "work": "Forage management", "indicator": "Native palatable species present in sampled quadrat (%)", "band": "PCT", "method": "Quadrat sampling; camera trap data", "evidence": ["Vegetation survey records", "Sign surveys"] },
+        { "work": "Water management", "indicator": "No. of water points vs approved plan + functionality", "band": "STD", "method": "Water point monitoring and seasonal surveys", "evidence": ["Geo-tagged photos of water points"] },
+        { "work": "Weed removal", "indicator": "Area under invasion (%)", "band": "INV", "method": "Pre and post-treatment vegetation assessment", "evidence": ["Weed removal and treatment records"] }
+      ]
+    },
+    {
+      "code": "ANR", "name": "Assisted Natural Regeneration", "category": "NPV",
+      "keywords": ["assisted natural", "anr", "regeneration"],
+      "datasheets": true,
+      "works": [
+        { "work": "Pits (advance works)", "indicator": "No. of pits vs target, size/quality", "band": "STD", "method": "Physical verification", "evidence": ["Measurement of pits (45x45x45 cm)"] },
+        { "work": "Plantation (direct seedlings and saplings)", "indicator": "Plantation survival percentage", "band": "PCT", "method": "10% random plot sampling (IIFM, Annexure C)", "evidence": ["Geo-tagged photographs of works"] },
+        { "work": "Species richness & ground flora", "indicator": "No. of species planted vs planned", "band": "STD", "method": "10 m circular sample units (FAO ANR guidelines)", "evidence": ["Geo-tagged permanent/fixed plots"] },
+        { "work": "De-weeding", "indicator": "Presence of weed within surveyed quadrat (%)", "band": "INV", "method": "Quadrat survey", "evidence": ["Official records"] },
+        { "work": "Fencing / fire prevention", "indicator": "Length/area covered vs approved plan", "band": "STD", "method": "Running length of fencing", "evidence": ["Geo-tagged photos"] },
+        { "work": "Thala making", "indicator": "Percentage of plantation with proper thala", "band": "PCT", "method": "Physical verification", "evidence": ["Geo-tagged photos"] }
+      ]
+    },
+    {
+      "code": "AR", "name": "Artificial Regeneration", "category": "NPV",
+      "keywords": ["artificial regeneration", "ar ", "block plantation"],
+      "works": [
+        { "work": "Pits (advance works)", "indicator": "No. of pits vs target, size/quality", "band": "STD", "method": "Physical verification", "evidence": ["Measurement books"] },
+        { "work": "Plantation", "indicator": "Plantation survival percentage", "band": "PCT", "method": "10% random plot sampling (Annexure C)", "evidence": ["Geo-tagged photographs"] },
+        { "work": "Fencing / firelines", "indicator": "Length/number created vs approved", "band": "INF", "method": "Physical measurement", "evidence": ["Measurement books", "Geo-tagged photos"] },
+        { "work": "Thala making", "indicator": "Percentage of plantation with proper thala", "band": "PCT", "method": "Physical verification", "evidence": ["Geo-tagged photos"] }
+      ]
+    },
+    {
+      "code": "SILV", "name": "Silviculture Operations in Forest", "category": "NPV",
+      "keywords": ["silvicult", "thinning", "pruning", "cleaning", "weeding"],
+      "works": [
+        { "work": "Weeding", "indicator": "Area treated vs total area", "band": "STD", "method": "Random quadrat sampling / fixed plots", "evidence": ["Weeding register", "Geo-tagged photos"] },
+        { "work": "Cleaning", "indicator": "Inferior/crooked trees removed vs planned", "band": "STD", "method": "Random quadrat sampling", "evidence": ["Marking lists", "Field inspection notes"] },
+        { "work": "Thinning", "indicator": "Removal vs estimated requirement", "band": "STD", "method": "Fixed plots / visual inspection", "evidence": ["Records of thinning"] },
+        { "work": "Pruning", "indicator": "Trees pruned vs target", "band": "STD", "method": "Visual inspection", "evidence": ["Pruning registers"] },
+        { "work": "Bedding", "indicator": "Area treated vs target + quality of beds", "band": "STD", "method": "Measurement of length and area", "evidence": ["Geo-tagged photographs"] }
+      ]
+    },
+    {
+      "code": "PROT", "name": "Protection of Plantation and Forest", "category": "NPV",
+      "keywords": ["protection", "fencing", "boundary", "pillar", "patrol", "watch tower", "hut"],
+      "works": [
+        { "work": "Fencing of forest areas", "indicator": "Running length/area fenced vs approved", "band": "STD", "method": "Physical measurement", "evidence": ["Measurement books", "Geo-tagged photos"] },
+        { "work": "Demarcation of forest boundary", "indicator": "Boundary pillars installed vs target", "band": "STD", "method": "Visual inspection", "evidence": ["Demarcation plans"] },
+        { "work": "Equipment for patrolling", "indicator": "Availability vs approved list", "band": "STD", "method": "Inventory verification", "evidence": ["Inventory registers"] },
+        { "work": "Vehicles for patrolling", "indicator": "Vehicles available vs approved", "band": "STD", "method": "Logbook analysis", "evidence": ["Vehicle logbooks"] },
+        { "work": "Protection huts / camps", "indicator": "Huts functional vs approved", "band": "INF", "method": "Site inspection; SoR compliance", "evidence": ["Construction records"] },
+        { "work": "Watch towers", "indicator": "Watch towers constructed vs approved", "band": "STD", "method": "Field visibility assessment", "evidence": ["Construction records"] },
+        { "work": "Forest protection squad", "indicator": "Patrolling done vs allotted", "band": "STD", "method": "GPS-based patrol tracking", "evidence": ["Patrol logbooks", "Duty rosters"] }
+      ]
+    },
+    {
+      "code": "PEST", "name": "Pest and Disease Control", "category": "NPV",
+      "keywords": ["pest", "disease"],
+      "works": [
+        { "work": "Area treated", "indicator": "Area treated vs infected area", "band": "STD", "method": "Pre and post-treatment plot surveys", "evidence": ["Purchase of chemicals", "Pest checklist", "Geo-tagged photos"] }
+      ]
+    },
+    {
+      "code": "FIRE", "name": "Forest Fire Prevention and Control", "category": "NPV",
+      "keywords": ["fire"],
+      "works": [
+        { "work": "Fire-fighting equipment", "indicator": "Procured vs approved", "band": "STD", "method": "Physical verification at depots/beats", "evidence": ["Purchase bills", "Stock registers"] },
+        { "work": "Fireline", "indicator": "Length/number created vs approved", "band": "STD", "method": "Field inspection before and during fire season", "evidence": ["Geo-tagged photos"] },
+        { "work": "Fire watchers", "indicator": "Fire watchers deployed vs approved", "band": "STD", "method": "Review of preparedness records", "evidence": ["Duty rosters"] },
+        { "work": "Fire watch towers", "indicator": "Towers constructed vs approved", "band": "STD", "method": "GPS-based location verification", "evidence": ["Site maps and GPS coordinates"] }
+      ]
+    },
+    {
+      "code": "SMC", "name": "Soil and Moisture Conservation", "category": "NPV",
+      "keywords": ["soil", "moisture", "smc", "gully"],
+      "works": [
+        { "work": "SMC structures", "indicator": "Structures completed vs target", "band": "STD", "method": "Physical verification and MB measurement", "evidence": ["Measurement books", "Geo-tagged photos"] },
+        { "work": "Soil moisture", "indicator": "Soil moisture at site vs adjacent forest", "band": "STD", "method": "Soil sampling at 10-15 cm", "evidence": ["Soil test records"] }
+      ]
+    },
+    {
+      "code": "VR", "name": "Voluntary Village Relocation", "category": "NPV",
+      "keywords": ["relocation", "village"],
+      "works": [
+        { "work": "Families relocated", "indicator": "Families relocated vs approved", "band": "STD", "method": "Household survey", "evidence": ["Relocation registers", "Payment records"] },
+        { "work": "Habitat recovery of vacated area", "indicator": "Vacated area treated vs total", "band": "STD", "method": "Field inspection", "evidence": ["Geo-tagged photos"] }
+      ]
+    },
+    {
+      "code": "NUR", "name": "Establishment and Modernisation of Nurseries", "category": "NPV",
+      "keywords": ["nursery", "nurseries", "planting stock"],
+      "works": [
+        { "work": "Nursery infrastructure", "indicator": "Components completed vs approved", "band": "INF", "method": "Physical inspection", "evidence": ["Construction records", "Geo-tagged photos"] },
+        { "work": "Quality planting material", "indicator": "Saplings produced vs target", "band": "STD", "method": "Stock verification", "evidence": ["Nursery registers"] }
+      ]
+    },
+    {
+      "code": "WSD", "name": "Supply of Wood-Saving Cooking Appliances", "category": "NPV",
+      "keywords": ["lpg", "cooking", "wood-saving", "chulha", "biogas"],
+      "works": [
+        { "work": "Appliances distributed", "indicator": "Beneficiaries covered vs approved", "band": "STD", "method": "Beneficiary sample survey", "evidence": ["Distribution registers", "Beneficiary photos"] },
+        { "work": "Appliances in use", "indicator": "Appliances functional in sample households (%)", "band": "PCT", "method": "Household visit", "evidence": ["Survey sheets"] }
+      ]
+    },
+    {
+      "code": "INFRA", "name": "Forest Infrastructure Development", "category": "NPV",
+      "keywords": ["building", "road", "infrastructure", "check post", "residential", "quarter"],
+      "works": [
+        { "work": "Buildings / roads / check posts", "indicator": "Works completed vs approved", "band": "INF", "method": "Site inspection; SoR compliance", "evidence": ["Construction records", "Pre and post completion photos"] }
+      ]
+    },
+    {
+      "code": "SURV", "name": "Survey and Mapping of Forest Areas", "category": "NPV",
+      "keywords": ["survey", "mapping", "gis", "dgps"],
+      "works": [
+        { "work": "Area surveyed / mapped", "indicator": "Area mapped vs target", "band": "STD", "method": "GIS verification", "evidence": ["KML/shape files", "Survey reports"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>CAMPA Chronicle · National CAMPA</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="National CAMPA homepage, Harit GyaanKosh repository and CAMPA Chronicle e-newsletter" />
+    <meta name="tpme-url" content="http://localhost:4200" />
+    <meta name="theme-color" content="#1b5e20" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="CAMPA Chronicle" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta property="og:title" content="CAMPA Chronicle" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+  </head>
+  <body>
+    <div id="boot-loader" class="cl-loader" role="status" aria-label="Loading">
+      <div class="cl-stage">
+        <div class="cl-orb">
+          <span class="cl-ring r1"></span><span class="cl-ring r2"></span><span class="cl-ring r3"></span>
+          <span class="cl-orbit o1"><i class="cl-leaf"></i></span>
+          <span class="cl-orbit o2"><i class="cl-leaf"></i></span>
+          <span class="cl-orbit o3"><i class="cl-leaf"></i></span>
+          <span class="cl-core"><img src="assets/logos/campa-logo.png" alt="" /></span>
+        </div>
+        <div class="cl-grove" aria-hidden="true"><i class="cl-tree"></i><i class="cl-tree"></i><i class="cl-tree"></i><i class="cl-tree"></i><i class="cl-tree"></i></div>
+        <div class="cl-title">HARIT GYANKOSH</div>
+        <div class="cl-sub">National CAMPA · CAMPA Chronicle</div>
+        <div class="cl-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="cl-tip">हरित भारत, समृद्ध भारत 🌱</div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var b = document.getElementById('boot-loader');
+        try { var m = localStorage.getItem('ui.theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', m); } catch (e) {}
+        if (location.pathname.indexOf('/print/') === 0) { b.remove(); return; }
+        // Failsafe: never keep the boot screen longer than 20 s.
+        setTimeout(function () { if (b.parentNode) b.remove(); }, 20000);
+      })();
+    </script>
+    <app-root></app-root>
+    <noscript>Please enable JavaScript to continue using this application.</noscript>
+  </body>
+</html>

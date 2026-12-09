@@ -1,0 +1,261 @@
+{
+  "configVersion": 1,
+  "timestamp": 1796833242560,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/chunk--kYUdjV8.js",
+        "/chunk-8ta7pSNR.js",
+        "/chunk-BJXRSJOZ.js",
+        "/chunk-BOaEEWip.js",
+        "/chunk-BWlEIzdt.js",
+        "/chunk-BgbOP8HD.js",
+        "/chunk-Big52Z3s.js",
+        "/chunk-BwYet9yT.js",
+        "/chunk-Bx367FJU.js",
+        "/chunk-C9cQA8K7.js",
+        "/chunk-CMy1YvfL.js",
+        "/chunk-CRzSQ3xN.js",
+        "/chunk-ClbH8QO5.js",
+        "/chunk-CuSR_3wq.js",
+        "/chunk-Cur7Ui_W.js",
+        "/chunk-Cx2vpIRa.js",
+        "/chunk-D7KvBalW.js",
+        "/chunk-DDnP3sRM.js",
+        "/chunk-DHwS7WMm.js",
+        "/chunk-DN5rHepJ.js",
+        "/chunk-DNigio80.js",
+        "/chunk-D_6f8gtA.js",
+        "/chunk-DnHug6z4.js",
+        "/chunk-EubQL_19.js",
+        "/chunk-Zz1j4OJ8.js",
+        "/chunk-mv8TWz7G.js",
+        "/chunk-uDpdDy8N.js",
+        "/favicon.ico",
+        "/index.html",
+        "/main-KJI5ILNH.js",
+        "/manifest.webmanifest",
+        "/polyfills-LVNOU2XZ.js",
+        "/styles-22ASODV3.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/assets/home/slide-chronicle.jpg",
+        "/assets/home/slide-forest.svg",
+        "/assets/home/slide-logbook.svg",
+        "/assets/logos/campa-logo.png",
+        "/assets/logos/emblem-gold.png",
+        "/assets/logos/emblem.png",
+        "/assets/logos/moefcc-left.png",
+        "/assets/logos/moefcc-right.png",
+        "/assets/logos/prakriti.png",
+        "/i18n/as.json",
+        "/i18n/bn.json",
+        "/i18n/en.json",
+        "/i18n/gu.json",
+        "/i18n/hi.json",
+        "/i18n/kn.json",
+        "/i18n/ml.json",
+        "/i18n/mni.json",
+        "/i18n/mr.json",
+        "/i18n/nag.json",
+        "/i18n/or.json",
+        "/i18n/pa.json",
+        "/i18n/ta.json",
+        "/i18n/te.json",
+        "/icons/apple-touch-icon.png",
+        "/icons/favicon-16x16.png",
+        "/icons/favicon-32x32.png",
+        "/icons/icon-128x128.png",
+        "/icons/icon-144x144.png",
+        "/icons/icon-152x152.png",
+        "/icons/icon-192x192.png",
+        "/icons/icon-384x384.png",
+        "/icons/icon-512x512.png",
+        "/icons/icon-72x72.png",
+        "/icons/icon-96x96.png",
+        "/icons/maskable-192x192.png",
+        "/icons/maskable-512x512.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "master-data",
+      "patterns": [
+        "\\/api\\/activities",
+        "\\/api\\/activities\\/.*",
+        "\\/api\\/catalog",
+        "\\/api\\/auth\\/me",
+        "\\/api\\/users",
+        "\\/api\\/users\\/.*"
+      ],
+      "strategy": "freshness",
+      "maxSize": 200,
+      "maxAge": 604800000,
+      "timeoutMs": 5000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    },
+    {
+      "name": "work",
+      "patterns": [
+        "\\/api\\/dashboard",
+        "\\/api\\/content",
+        "\\/api\\/content\\/.*",
+        "\\/api\\/notifications"
+      ],
+      "strategy": "freshness",
+      "maxSize": 300,
+      "maxAge": 259200000,
+      "timeoutMs": 6000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    },
+    {
+      "name": "public",
+      "patterns": [
+        "\\/api\\/public\\/newsletters",
+        "\\/api\\/public\\/newsletters\\/.*",
+        "\\/api\\/public\\/headline",
+        "\\/api\\/public\\/newsletter-templates"
+      ],
+      "strategy": "freshness",
+      "maxSize": 100,
+      "maxAge": 172800000,
+      "timeoutMs": 5000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    },
+    {
+      "name": "files",
+      "patterns": [
+        "\\/api\\/public\\/files\\/.*",
+        "\\/api\\/files\\/.*"
+      ],
+      "strategy": "performance",
+      "maxSize": 300,
+      "maxAge": 2592000000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/assets/home/slide-chronicle.jpg": "3598bc5887c34357f33513a4fdfdaf2e59259bf4",
+    "/assets/home/slide-forest.svg": "f3878bbf3b9b68c3bc838585ec4122d2c0d40bc5",
+    "/assets/home/slide-logbook.svg": "2b4f2ba16efaa416bbeb721c4e23bba6acf48469",
+    "/assets/logos/campa-logo.png": "0555861373efed812dac1d25b38e583db4244f46",
+    "/assets/logos/emblem-gold.png": "82f3d832a9fc57a582103a7330a3b24d691e9373",
+    "/assets/logos/emblem.png": "9e36918efa2062feee4a944e59ee2d765119909d",
+    "/assets/logos/moefcc-left.png": "d0a87ddfd2ccf25fcf5be954b82c61521d731235",
+    "/assets/logos/moefcc-right.png": "1711a6ea5f9ac06b62a5af6058cfe07ddfca6e18",
+    "/assets/logos/prakriti.png": "b89a8a18b1001ee19596e2a9f969022b0e4a79ec",
+    "/chunk--kYUdjV8.js": "e9dc870e77f650e466c38c44a83029e5667eeae7",
+    "/chunk-8ta7pSNR.js": "692c5576555fc22ee61a78e9242708ae254c064c",
+    "/chunk-BJXRSJOZ.js": "f2d6352004af75a06544a59b929af88c79cb4e22",
+    "/chunk-BOaEEWip.js": "8d83c858ee1d574c45ebe454af71fb849073e56b",
+    "/chunk-BWlEIzdt.js": "fe0c511710c0491083132d36a433977af7f40682",
+    "/chunk-BgbOP8HD.js": "23065dce4c42d8691353b8810ca8449767fd5336",
+    "/chunk-Big52Z3s.js": "caa1070aaf4645c958e5ad7e7b0d6e3032355000",
+    "/chunk-BwYet9yT.js": "02063112b3b9b174fe84d9e14e2aa1ddf816c05d",
+    "/chunk-Bx367FJU.js": "ababfa5a0a9366d35a6a4a44f40de48f04ef31ae",
+    "/chunk-C9cQA8K7.js": "770f97254b428b3f90e186f295f3cc36d3de0689",
+    "/chunk-CMy1YvfL.js": "bfc2c4c4d2389ee0bcd9da97553eed38a85c3f8c",
+    "/chunk-CRzSQ3xN.js": "26a4b20cf7aa785d367082087731a798dceeb173",
+    "/chunk-ClbH8QO5.js": "f47dd6ba0ef31090c4567d2c76fb92744d13dde2",
+    "/chunk-CuSR_3wq.js": "4ed2abce6c24ee9ce5620f17beaaa4517ebe1027",
+    "/chunk-Cur7Ui_W.js": "0f19ab4044746a95fbbb9d0fa02ce1e1b274604e",
+    "/chunk-Cx2vpIRa.js": "e1dcd0e239ad3754c218249f9b3925f76bf612c9",
+    "/chunk-D7KvBalW.js": "6a552b53be43221c4a8b78ddf4af36b7904fc3bd",
+    "/chunk-DDnP3sRM.js": "44983f4dd457221026d510c9383b504d82f39050",
+    "/chunk-DHwS7WMm.js": "f8684c36f4955e3f6725d09cf983b10fced7be99",
+    "/chunk-DN5rHepJ.js": "b77401af010c20aa1170cbdf0f185e28394bfdbd",
+    "/chunk-DNigio80.js": "4e3055b5e40f75f595dbcbe9204e26f7273d74d1",
+    "/chunk-D_6f8gtA.js": "cd26e8feaac4b1d73babe3c179df859de7285883",
+    "/chunk-DnHug6z4.js": "f9e7c3dcf7ed6a82e231503f2fcab7a40c182f46",
+    "/chunk-EubQL_19.js": "ca84c789fb1c7c85e3184bce587820de055937c4",
+    "/chunk-Zz1j4OJ8.js": "711cf4c9b21567a1b15d7cc48224cb86f94d55fe",
+    "/chunk-mv8TWz7G.js": "9a99211bfb97574117fe724245b9cea60f3590eb",
+    "/chunk-uDpdDy8N.js": "1b77101e693906fe68db1389843976e2bac4c88b",
+    "/favicon.ico": "286a44d0ef95ca791b14c3eba4227e21b0fe581d",
+    "/i18n/as.json": "25848f5b184a1d971ca33cafd0f31a926150d461",
+    "/i18n/bn.json": "2909aa805e1f771e0fa7dcdc5b37dda2ab8a0d55",
+    "/i18n/en.json": "b921e25be019677427ea33060a0f1098ca5375f7",
+    "/i18n/gu.json": "c0f47be48fa5ed57b1bbf336422b2d55b086461a",
+    "/i18n/hi.json": "d2cbc31d79f4ccb8741bdd0541ba44c391e660a0",
+    "/i18n/kn.json": "70021154ee392d23665352446072eb80c5404656",
+    "/i18n/ml.json": "c235b371eacb35fdb47789f437a83306395503da",
+    "/i18n/mni.json": "d5f72a249b863660ea8948e8853de0d4abe8277c",
+    "/i18n/mr.json": "e294e89379f35025cb8e390d28fd2322ee2431b8",
+    "/i18n/nag.json": "3f14198524a010c9a706168f725c567f2e28a6da",
+    "/i18n/or.json": "b17330b4a0e91ee4c6e82f022645fefb00eaced6",
+    "/i18n/pa.json": "42d6b53161d1ed4d2fb2d626e906a3bdeba810c9",
+    "/i18n/ta.json": "2f1086e13159f19fb92416a50644d64309e09515",
+    "/i18n/te.json": "548db2051f5706e1aecab8f3bf4df1f7e159efea",
+    "/icons/apple-touch-icon.png": "c040759baff01cf8001902dd395af70f2b9ce0f3",
+    "/icons/favicon-16x16.png": "bd37c69cef0644668bfb8981a6cf79419b90d212",
+    "/icons/favicon-32x32.png": "3144d966b99ac4db397cd09d0e493ab589abe57a",
+    "/icons/icon-128x128.png": "1be7f80e9cb3603e94454be27c1d8cb695fb4f83",
+    "/icons/icon-144x144.png": "4fbe7e7b5be9d38d0e81ecb0b75e53704e541f6d",
+    "/icons/icon-152x152.png": "1dbd6dcfccb3eb15708fb4cf8807756968981a7c",
+    "/icons/icon-192x192.png": "15870bceaf623b608a2ccd7e7765d69d58161d8a",
+    "/icons/icon-384x384.png": "823e7c84930c473b009aadf16f14401dd1c443ee",
+    "/icons/icon-512x512.png": "d763c0a3e1625bdcee8044df0b1b4b4178e60353",
+    "/icons/icon-72x72.png": "70492eae40885c4e496b49ee90d167934c45b657",
+    "/icons/icon-96x96.png": "d9f68b3dc2b6b320aa077df06784f80ad5339707",
+    "/icons/maskable-192x192.png": "32dc4745391afd02aad7ec5045301a652b848ce0",
+    "/icons/maskable-512x512.png": "e9823f3a809654261a34b5fb0826e7b70f4b03da",
+    "/index.html": "13ce0f4001c6a27f942ad4f31f70e6ac14071cc6",
+    "/main-KJI5ILNH.js": "ec101c7b34887c91711c36b972ef92bc9b2e10f7",
+    "/manifest.webmanifest": "2ad758b16c719da5436160bd07aa263d9af27ea2",
+    "/polyfills-LVNOU2XZ.js": "2f9a12d1b36d16ea2c21645c118124acea70f07e",
+    "/styles-22ASODV3.css": "bb6c2cc57583240f807c6e3501de5ba6dce792e8"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/api\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
